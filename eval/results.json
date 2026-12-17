@@ -1,0 +1,183 @@
+{
+  "packs": [
+    {
+      "pack": "support",
+      "display_name": "Customer support tickets",
+      "router": {
+        "items": 1000,
+        "classification_accuracy": 1.0,
+        "priority_accuracy": 0.975,
+        "policy_flags": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 160,
+          "fp": 0,
+          "fn": 0
+        },
+        "review_rate": 0.161,
+        "review_items": 161,
+        "escalated_items": 200,
+        "escalation_rate": 0.2,
+        "total_cost_usd": 0.6,
+        "cost_per_item_usd": 0.0006,
+        "avg_latency_ms": 0.0114
+      },
+      "single_tier": {
+        "items": 1000,
+        "classification_accuracy": 0.899,
+        "priority_accuracy": 0.88,
+        "policy_flags": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 160,
+          "fp": 0,
+          "fn": 0
+        },
+        "review_rate": 0.325,
+        "review_items": 325,
+        "escalated_items": 0,
+        "escalation_rate": 0.0,
+        "total_cost_usd": 0.2,
+        "cost_per_item_usd": 0.0002,
+        "avg_latency_ms": 0.011
+      },
+      "time_saved": {
+        "manual_baseline_minutes_per_item": 4,
+        "oversight_minutes_per_auto_item": 0.5,
+        "manual_total_minutes": 4000,
+        "with_anyqueue_minutes": 1063.5,
+        "minutes_saved": 2936.5,
+        "hours_saved": 48.94
+      }
+    },
+    {
+      "pack": "applications",
+      "display_name": "Job applications inbox",
+      "router": {
+        "items": 1000,
+        "classification_accuracy": 1.0,
+        "priority_accuracy": 1.0,
+        "policy_flags": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 209,
+          "fp": 0,
+          "fn": 0
+        },
+        "review_rate": 0.209,
+        "review_items": 209,
+        "escalated_items": 433,
+        "escalation_rate": 0.433,
+        "total_cost_usd": 1.066,
+        "cost_per_item_usd": 0.001066,
+        "avg_latency_ms": 0.012
+      },
+      "single_tier": {
+        "items": 1000,
+        "classification_accuracy": 0.812,
+        "priority_accuracy": 0.851,
+        "policy_flags": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 209,
+          "fp": 0,
+          "fn": 0
+        },
+        "review_rate": 0.596,
+        "review_items": 596,
+        "escalated_items": 0,
+        "escalation_rate": 0.0,
+        "total_cost_usd": 0.2,
+        "cost_per_item_usd": 0.0002,
+        "avg_latency_ms": 0.0064
+      },
+      "time_saved": {
+        "manual_baseline_minutes_per_item": 5,
+        "oversight_minutes_per_auto_item": 0.5,
+        "manual_total_minutes": 5000,
+        "with_anyqueue_minutes": 1440.5,
+        "minutes_saved": 3559.5,
+        "hours_saved": 59.33
+      }
+    },
+    {
+      "pack": "invoices",
+      "display_name": "Vendor invoices",
+      "router": {
+        "items": 1000,
+        "classification_accuracy": 1.0,
+        "priority_accuracy": 1.0,
+        "policy_flags": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 538,
+          "fp": 0,
+          "fn": 0
+        },
+        "review_rate": 0.538,
+        "review_items": 538,
+        "escalated_items": 207,
+        "escalation_rate": 0.207,
+        "total_cost_usd": 0.614,
+        "cost_per_item_usd": 0.000614,
+        "avg_latency_ms": 0.0132
+      },
+      "single_tier": {
+        "items": 1000,
+        "classification_accuracy": 0.883,
+        "priority_accuracy": 0.878,
+        "policy_flags": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 538,
+          "fp": 0,
+          "fn": 0
+        },
+        "review_rate": 0.628,
+        "review_items": 628,
+        "escalated_items": 0,
+        "escalation_rate": 0.0,
+        "total_cost_usd": 0.2,
+        "cost_per_item_usd": 0.0002,
+        "avg_latency_ms": 0.0094
+      },
+      "time_saved": {
+        "manual_baseline_minutes_per_item": 6,
+        "oversight_minutes_per_auto_item": 0.5,
+        "manual_total_minutes": 6000,
+        "with_anyqueue_minutes": 3459.0,
+        "minutes_saved": 2541.0,
+        "hours_saved": 42.35
+      }
+    }
+  ],
+  "overall": {
+    "router": {
+      "items": 3000,
+      "classification_accuracy": 1.0,
+      "priority_accuracy": 0.9917,
+      "review_rate": 0.3027,
+      "cost_per_item_usd": 0.00076,
+      "avg_latency_ms": 0.0122
+    },
+    "single_tier": {
+      "classification_accuracy": 0.8647,
+      "priority_accuracy": 0.8697,
+      "cost_per_item_usd": 0.0002,
+      "avg_latency_ms": 0.0089
+    },
+    "hours_saved_total": 150.62
+  },
+  "assumptions": {
+    "cost_model_usd_per_item": {
+      "cheap_tier": 0.0002,
+      "strong_tier": 0.002
+    },
+    "oversight_minutes_per_auto_item": 0.5,
+    "manual_baseline_minutes_per_item_by_pack": {
+      "support": 4,
+      "applications": 5,
+      "invoices": 6
+    }
+  }
+}
