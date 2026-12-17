@@ -1,0 +1,8 @@
+[project]
+name = "anyqueue-ai"
+version = "0.1.0"
+description = "One engine, any inbox: a domain-agnostic intake engine (classify, prioritise, policy-check, route, draft, review) with pluggable domain packs."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
