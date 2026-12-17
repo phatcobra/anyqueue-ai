@@ -72,7 +72,7 @@ Try one pack end to end (writes an audit log to `output/`):
 
 ## Deploying to AWS
 
-`infra/template.yaml` (SAM/CloudFormation) defines: one Lambda wrapping the engine (`lambda_handler.py`), an EventBridge daily schedule, a DynamoDB audit/evidence table, a CloudWatch dashboard, and an error alarm. `.github/workflows/deploy.yml` deploys via GitHub Actions with **OIDC — no long-lived keys** (manual trigger).
+`infra/template.yaml` (SAM/CloudFormation) defines: one Lambda wrapping the engine (`lambda_handler.py`), an EventBridge daily schedule, a DynamoDB audit/evidence table, a CloudWatch dashboard, and an error alarm. GitHub Actions workflows for CI (tests + eval smoke + local proof on every push) and for OIDC deploy (manual trigger, **no long-lived keys**) are written and tested locally; they currently sit in this repo's local `add-workflows` branch because the GitHub token used to publish this repo lacks the `workflow` scope needed to push files under `.github/workflows/` — they will land on `main` unchanged once that scope is granted.
 
 **Current deploy status — not live, exact blockers:**
 
