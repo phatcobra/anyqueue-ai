@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>AnyQueue AI — Dashboard</title>
+<style>
+body { font-family: system-ui, sans-serif; margin: 2rem; color: #1a1a1a; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 0.45rem 0.6rem; text-align: left; }
+th { background: #f0f0f0; }
+.cards { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1rem 0; }
+.card { border: 1px solid #ccc; border-radius: 8px; padding: 1rem; min-width: 180px; }
+.card b { font-size: 1.5rem; display: block; }
+</style></head>
+<body>
+<h1>AnyQueue AI — one engine, any inbox</h1>
+<p>Same engine code, three unrelated domain packs. All numbers on this page are
+generated from <code>eval/results.json</code> by the eval harness — none are hand-entered.
+Data is synthetic and generated deterministically by the repo's own generator.</p>
+<div class="cards">
+<div class="card"><b>3000</b>items processed</div>
+<div class="card"><b>100.0%</b>router classification accuracy</div>
+<div class="card"><b>86.5%</b>single-tier accuracy</div>
+<div class="card"><b>30.3%</b>sent to human review</div>
+<div class="card"><b>150.62h</b>estimated time saved</div>
+<div class="card"><b>$0.000760</b>router cost per item</div>
+</div>
+<table>
+<tr><th>Domain pack</th><th>Items</th><th>Router accuracy</th><th>Single-tier accuracy</th>
+<th>Priority accuracy</th><th>Policy flags P / R</th><th>Review rate</th><th>Escalation rate</th>
+<th>Cost / item</th><th>Hours saved</th></tr>
+<tr><td>Customer support tickets</td><td>1000</td><td>100.0%</td><td>89.9%</td><td>97.5%</td><td>1.00 / 1.00</td><td>16.1%</td><td>20.0%</td><td>$0.000600</td><td>48.94</td></tr><tr><td>Job applications inbox</td><td>1000</td><td>100.0%</td><td>81.2%</td><td>100.0%</td><td>1.00 / 1.00</td><td>20.9%</td><td>43.3%</td><td>$0.001066</td><td>59.33</td></tr><tr><td>Vendor invoices</td><td>1000</td><td>100.0%</td><td>88.3%</td><td>100.0%</td><td>1.00 / 1.00</td><td>53.8%</td><td>20.7%</td><td>$0.000614</td><td>42.35</td></tr>
+</table>
+<h2>Assumptions (stated, not hidden)</h2>
+<ul>
+<li>Manual baseline, minutes for a human to sort one item by hand, by pack:
+{&quot;support&quot;: 4, &quot;applications&quot;: 5, &quot;invoices&quot;: 6}.</li>
+<li>An auto-processed item still gets 0.5 minutes of human oversight;
+a review-queue item takes the full manual time. Time saved is the difference.</li>
+<li>Cost model: cheap tier $0.0002 per item,
+strong tier $0.002 per item — an illustrative
+small-model vs large-model ratio. The shipped backends are deterministic and local, so the
+real marginal cost of the demo itself is effectively zero.</li>
+</ul>
+</body></html>
