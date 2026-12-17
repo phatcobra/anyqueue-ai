@@ -1,0 +1,113 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  AnyQueue AI — universal intake engine. One Lambda wraps the engine,
+  EventBridge invokes it on a schedule with a sample batch, DynamoDB
+  stores the audit/evidence log, and CloudWatch gets a dashboard and
+  an error alarm. Written for this repo (SAM/CloudFormation), following
+  the same OIDC GitHub Actions deploy pattern as aws-operations-poc.
+
+Globals:
+  Function:
+    Runtime: python3.12
+    Timeout: 60
+    MemorySize: 256
+
+Resources:
+  AnyQueueFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: anyqueue-ai-engine
+      CodeUri: ../
+      Handler: lambda_handler.handler
+      Description: AnyQueue intake engine (classify, prioritise, policy-check, route, draft, review queue).
+      Environment:
+        Variables:
+          AUDIT_TABLE: !Ref AuditTable
+      Policies:
+        - DynamoDBCrudPolicy:
+            TableName: !Ref AuditTable
+      Events:
+        DailySampleRun:
+          Type: Schedule
+          Properties:
+            Schedule: rate(1 day)
+            Input: '{"pack": "support"}'
+
+  AuditTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: anyqueue-ai-audit
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: pk
+          AttributeType: S
+        - AttributeName: seq
+          AttributeType: N
+      KeySchema:
+        - AttributeName: pk
+          KeyType: HASH
+        - AttributeName: seq
+          KeyType: RANGE
+
+  AnyQueueDashboard:
+    Type: AWS::CloudWatch::Dashboard
+    Properties:
+      DashboardName: anyqueue-ai
+      DashboardBody: !Sub |
+        {
+          "widgets": [
+            {
+              "type": "metric",
+              "x": 0, "y": 0, "width": 12, "height": 6,
+              "properties": {
+                "title": "Engine invocations and errors",
+                "metrics": [
+                  ["AWS/Lambda", "Invocations", "FunctionName", "${AnyQueueFunction}"],
+                  ["AWS/Lambda", "Errors", "FunctionName", "${AnyQueueFunction}"]
+                ],
+                "period": 86400,
+                "stat": "Sum",
+                "region": "${AWS::Region}"
+              }
+            },
+            {
+              "type": "metric",
+              "x": 12, "y": 0, "width": 12, "height": 6,
+              "properties": {
+                "title": "Engine duration (ms)",
+                "metrics": [
+                  ["AWS/Lambda", "Duration", "FunctionName", "${AnyQueueFunction}"]
+                ],
+                "period": 86400,
+                "stat": "Average",
+                "region": "${AWS::Region}"
+              }
+            }
+          ]
+        }
+
+  AnyQueueErrorAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: anyqueue-ai-errors
+      AlarmDescription: AnyQueue Lambda is erroring.
+      Namespace: AWS/Lambda
+      MetricName: Errors
+      Dimensions:
+        - Name: FunctionName
+          Value: !Ref AnyQueueFunction
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+
+Outputs:
+  FunctionName:
+    Description: Deployed engine function name
+    Value: !Ref AnyQueueFunction
+  AuditTableName:
+    Description: DynamoDB audit/evidence table
+    Value: !Ref AuditTable
