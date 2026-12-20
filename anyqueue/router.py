@@ -1,4 +1,4 @@
-"""Model router.
+"""Two-tier rules router. Both tiers are fixed keyword rules, not AI models.
 
 Strategy: try the cheap tier first. Escalate to the strong tier when
 the cheap answer is not trustworthy — low confidence, or no keyword

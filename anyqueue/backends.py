@@ -3,7 +3,7 @@
 Two deterministic local backends ship in the box and need NO API keys:
 
 * ``CheapBackend``  — a fast keyword pass over a small keyword set.
-  This is the "cheap/fast tier" of the model router.
+  This is the "cheap/fast tier" of the rules router.
 * ``StrongBackend`` — an expanded pass: the full synonym set, plus the
   pack's structured field rules (the "strong tier").
 

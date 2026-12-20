@@ -1,7 +1,7 @@
 """The AnyQueue engine — identical code for every domain pack.
 
 Pipeline per item:
-  ingest -> classify + prioritise (model router) -> extract key fields
+  ingest -> classify + prioritise (rules router) -> extract key fields
   -> check pack policy rules -> draft next action -> decide:
   AUTO (confident, no policy flags) or REVIEW (low confidence or any
   policy flag — the engine never auto-closes those) -> audit log entry.

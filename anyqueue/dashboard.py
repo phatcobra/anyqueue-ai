@@ -44,7 +44,7 @@ def build_dashboard(results_path=None, out_path=None):
     assumptions = results["assumptions"]
     page = f"""<!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><title>AnyQueue AI — Dashboard</title>
+<head><meta charset="utf-8"><title>AnyQueue — Dashboard</title>
 <style>
 body {{ font-family: system-ui, sans-serif; margin: 2rem; color: #1a1a1a; }}
 table {{ border-collapse: collapse; width: 100%; }}
@@ -55,7 +55,7 @@ th {{ background: #f0f0f0; }}
 .card b {{ font-size: 1.5rem; display: block; }}
 </style></head>
 <body>
-<h1>AnyQueue AI — one engine, any inbox</h1>
+<h1>AnyQueue — one rules engine, any inbox (fixed rules, not AI)</h1>
 <p>Same engine code, three unrelated domain packs. All numbers on this page are
 generated from <code>eval/results.json</code> by the eval harness — none are hand-entered.
 Data is synthetic and generated deterministically by the repo's own generator.</p>
