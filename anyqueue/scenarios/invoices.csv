@@ -1,0 +1,1001 @@
+category,wording,priority,phrase,vendor,invoice,amount,po
+missing-po,ambiguous,medium,0,Harbor Office Co,7000,2200,
+duplicate-suspect,clear,low,0,Northwind Supplies,7001,994,PO-4435
+duplicate-suspect,clear,high,0,Prairie Paper Goods,7002,2416,PO-4497
+over-threshold,clear,low,0,Blue Peak Logistics,7003,6885,PO-4375
+duplicate-suspect,clear,medium,0,Northwind Supplies,7004,737,PO-4115
+approve-ready,clear,medium,1,Prairie Paper Goods,7005,1788,PO-4714
+approve-ready,clear,high,1,Summit Cloud Services,7006,2770,PO-4818
+over-threshold,ambiguous,low,0,Northwind Supplies,7007,7259,PO-4554
+duplicate-suspect,clear,low,0,Prairie Paper Goods,7005,1788,PO-4711
+over-threshold,clear,low,0,Blue Peak Logistics,7009,8776,PO-4893
+approve-ready,clear,medium,0,Harbor Office Co,7010,2257,PO-4437
+approve-ready,clear,high,1,Blue Peak Logistics,7011,2340,PO-4714
+over-threshold,clear,medium,1,Blue Peak Logistics,7012,6149,PO-4830
+over-threshold,ambiguous,low,0,Blue Peak Logistics,7013,8895,PO-4412
+approve-ready,clear,low,0,Summit Cloud Services,7014,773,PO-4877
+over-threshold,clear,medium,1,Harbor Office Co,7015,8175,PO-4064
+approve-ready,ambiguous,low,0,Northwind Supplies,7016,2502,PO-4468
+missing-po,clear,low,0,Prairie Paper Goods,7017,2966,
+missing-po,clear,low,0,Harbor Office Co,7018,3290,
+approve-ready,ambiguous,low,0,Northwind Supplies,7019,1461,PO-4720
+approve-ready,clear,medium,0,Northwind Supplies,7020,3095,PO-4349
+missing-po,clear,medium,0,Blue Peak Logistics,7021,3101,
+duplicate-suspect,clear,low,0,Summit Cloud Services,7006,2770,PO-4630
+approve-ready,clear,medium,0,Northwind Supplies,7023,2892,PO-4385
+over-threshold,ambiguous,medium,0,Northwind Supplies,7024,8656,PO-4373
+approve-ready,clear,high,0,Northwind Supplies,7025,1818,PO-4185
+approve-ready,clear,medium,1,Blue Peak Logistics,7026,2464,PO-4616
+approve-ready,clear,medium,1,Northwind Supplies,7027,3330,PO-4897
+missing-po,ambiguous,medium,0,Northwind Supplies,7028,3363,
+over-threshold,clear,low,0,Summit Cloud Services,7029,8464,PO-4764
+duplicate-suspect,clear,medium,0,Northwind Supplies,7020,3095,PO-4386
+approve-ready,clear,low,0,Prairie Paper Goods,7031,1075,PO-4878
+approve-ready,clear,medium,1,Summit Cloud Services,7032,3223,PO-4510
+missing-po,clear,medium,0,Summit Cloud Services,7033,4003,
+approve-ready,clear,high,1,Blue Peak Logistics,7034,2478,PO-4003
+approve-ready,clear,medium,1,Summit Cloud Services,7035,2564,PO-4766
+approve-ready,clear,low,0,Summit Cloud Services,7036,3688,PO-4224
+missing-po,clear,high,0,Blue Peak Logistics,7037,1735,
+over-threshold,clear,low,0,Summit Cloud Services,7038,6472,PO-4888
+approve-ready,clear,high,1,Summit Cloud Services,7039,3924,PO-4483
+approve-ready,ambiguous,high,0,Blue Peak Logistics,7040,1412,PO-4686
+approve-ready,ambiguous,low,0,Summit Cloud Services,7041,279,PO-4225
+approve-ready,ambiguous,high,1,Prairie Paper Goods,7042,2698,PO-4829
+approve-ready,clear,medium,1,Summit Cloud Services,7043,396,PO-4485
+over-threshold,clear,medium,0,Harbor Office Co,7044,8034,PO-4552
+approve-ready,clear,medium,1,Prairie Paper Goods,7045,3157,PO-4230
+missing-po,clear,medium,0,Summit Cloud Services,7046,4444,
+duplicate-suspect,clear,low,0,Harbor Office Co,7010,2257,PO-4583
+duplicate-suspect,clear,medium,0,Blue Peak Logistics,7034,2478,PO-4001
+over-threshold,clear,low,0,Harbor Office Co,7049,6238,PO-4520
+duplicate-suspect,clear,low,0,Northwind Supplies,7020,3095,PO-4363
+duplicate-suspect,clear,medium,1,Prairie Paper Goods,7045,3157,PO-4623
+missing-po,clear,medium,0,Blue Peak Logistics,7052,1731,
+approve-ready,clear,medium,1,Summit Cloud Services,7053,2057,PO-4425
+approve-ready,clear,medium,0,Northwind Supplies,7054,124,PO-4433
+over-threshold,clear,low,0,Harbor Office Co,7055,7376,PO-4215
+missing-po,clear,medium,1,Summit Cloud Services,7056,3322,
+missing-po,clear,medium,0,Northwind Supplies,7057,356,
+duplicate-suspect,clear,high,1,Summit Cloud Services,7014,773,PO-4641
+approve-ready,clear,high,0,Northwind Supplies,7059,195,PO-4650
+missing-po,clear,high,1,Summit Cloud Services,7060,2358,
+approve-ready,clear,medium,1,Harbor Office Co,7061,2222,PO-4252
+missing-po,clear,medium,1,Blue Peak Logistics,7062,4445,
+over-threshold,clear,low,0,Summit Cloud Services,7063,6990,PO-4040
+over-threshold,clear,high,1,Northwind Supplies,7064,6388,PO-4725
+missing-po,clear,high,1,Blue Peak Logistics,7065,4008,
+approve-ready,clear,low,0,Blue Peak Logistics,7066,2352,PO-4056
+missing-po,ambiguous,high,0,Northwind Supplies,7067,357,
+missing-po,clear,high,1,Summit Cloud Services,7068,3098,
+missing-po,ambiguous,low,0,Northwind Supplies,7069,724,
+over-threshold,ambiguous,high,0,Blue Peak Logistics,7070,6375,PO-4412
+approve-ready,clear,medium,0,Blue Peak Logistics,7071,3846,PO-4832
+approve-ready,clear,high,1,Northwind Supplies,7072,3550,PO-4390
+over-threshold,clear,low,0,Prairie Paper Goods,7073,8592,PO-4467
+approve-ready,clear,medium,1,Summit Cloud Services,7074,3777,PO-4893
+duplicate-suspect,clear,medium,1,Summit Cloud Services,7043,396,PO-4764
+duplicate-suspect,clear,medium,0,Summit Cloud Services,7074,3777,PO-4178
+approve-ready,ambiguous,medium,0,Prairie Paper Goods,7077,134,PO-4861
+over-threshold,clear,low,0,Northwind Supplies,7078,6116,PO-4693
+missing-po,clear,low,0,Summit Cloud Services,7079,1316,
+duplicate-suspect,clear,high,1,Harbor Office Co,7061,2222,PO-4246
+missing-po,clear,low,0,Northwind Supplies,7081,1289,
+approve-ready,clear,medium,1,Blue Peak Logistics,7082,1387,PO-4641
+approve-ready,clear,medium,0,Prairie Paper Goods,7083,1597,PO-4825
+missing-po,clear,medium,0,Prairie Paper Goods,7084,4081,
+over-threshold,clear,medium,0,Northwind Supplies,7085,6856,PO-4769
+approve-ready,clear,high,0,Blue Peak Logistics,7086,1104,PO-4826
+duplicate-suspect,clear,medium,0,Blue Peak Logistics,7071,3846,PO-4267
+over-threshold,clear,low,0,Blue Peak Logistics,7088,8831,PO-4784
+over-threshold,clear,low,0,Northwind Supplies,7089,6366,PO-4323
+approve-ready,clear,high,0,Harbor Office Co,7090,387,PO-4160
+duplicate-suspect,clear,low,0,Summit Cloud Services,7035,2564,PO-4891
+approve-ready,clear,medium,1,Prairie Paper Goods,7092,3457,PO-4365
+over-threshold,ambiguous,low,0,Summit Cloud Services,7093,8429,PO-4419
+duplicate-suspect,ambiguous,medium,0,Northwind Supplies,7019,1461,PO-4370
+missing-po,clear,high,1,Northwind Supplies,7095,1093,
+over-threshold,clear,medium,1,Northwind Supplies,7096,7512,PO-4666
+over-threshold,ambiguous,high,1,Harbor Office Co,7097,7031,PO-4353
+duplicate-suspect,clear,high,0,Prairie Paper Goods,7031,1075,PO-4088
+approve-ready,ambiguous,high,0,Blue Peak Logistics,7099,2253,PO-4377
+duplicate-suspect,ambiguous,low,0,Blue Peak Logistics,7066,2352,PO-4768
+over-threshold,clear,high,0,Summit Cloud Services,7101,9076,PO-4024
+over-threshold,clear,low,0,Summit Cloud Services,7102,8533,PO-4838
+approve-ready,clear,high,1,Prairie Paper Goods,7103,2759,PO-4611
+over-threshold,clear,low,0,Prairie Paper Goods,7104,6752,PO-4244
+duplicate-suspect,clear,low,0,Northwind Supplies,7025,1818,PO-4391
+approve-ready,clear,medium,0,Prairie Paper Goods,7106,1577,PO-4884
+duplicate-suspect,ambiguous,medium,0,Summit Cloud Services,7014,773,PO-4765
+missing-po,clear,low,0,Summit Cloud Services,7108,826,
+duplicate-suspect,ambiguous,high,1,Harbor Office Co,7061,2222,PO-4711
+over-threshold,ambiguous,medium,0,Northwind Supplies,7110,7637,PO-4286
+duplicate-suspect,ambiguous,high,0,Blue Peak Logistics,7034,2478,PO-4198
+approve-ready,ambiguous,medium,0,Northwind Supplies,7112,1014,PO-4795
+missing-po,clear,low,0,Blue Peak Logistics,7113,1186,
+missing-po,ambiguous,high,0,Harbor Office Co,7114,700,
+missing-po,clear,high,0,Blue Peak Logistics,7115,2824,
+missing-po,clear,high,1,Summit Cloud Services,7116,2623,
+approve-ready,clear,medium,0,Northwind Supplies,7117,2024,PO-4498
+approve-ready,clear,medium,0,Harbor Office Co,7118,2097,PO-4751
+approve-ready,clear,low,0,Prairie Paper Goods,7119,125,PO-4488
+approve-ready,clear,medium,1,Blue Peak Logistics,7120,3865,PO-4759
+approve-ready,clear,medium,0,Harbor Office Co,7121,667,PO-4182
+missing-po,clear,low,0,Harbor Office Co,7122,1761,
+approve-ready,clear,medium,0,Harbor Office Co,7123,1899,PO-4224
+duplicate-suspect,clear,medium,1,Prairie Paper Goods,7045,3157,PO-4334
+missing-po,clear,medium,0,Harbor Office Co,7125,1074,
+missing-po,clear,medium,0,Prairie Paper Goods,7126,852,
+approve-ready,clear,high,1,Harbor Office Co,7127,969,PO-4806
+missing-po,ambiguous,low,0,Summit Cloud Services,7128,3789,
+missing-po,clear,medium,1,Harbor Office Co,7129,1906,
+approve-ready,clear,medium,0,Prairie Paper Goods,7130,3578,PO-4753
+duplicate-suspect,clear,medium,1,Summit Cloud Services,7006,2770,PO-4101
+over-threshold,ambiguous,low,0,Prairie Paper Goods,7132,8657,PO-4734
+missing-po,clear,medium,1,Summit Cloud Services,7133,1041,
+duplicate-suspect,clear,low,0,Harbor Office Co,7090,387,PO-4069
+over-threshold,ambiguous,medium,0,Blue Peak Logistics,7135,7904,PO-4862
+duplicate-suspect,clear,medium,1,Harbor Office Co,7123,1899,PO-4670
+approve-ready,clear,low,0,Blue Peak Logistics,7137,2513,PO-4784
+over-threshold,ambiguous,low,0,Harbor Office Co,7138,6220,PO-4633
+approve-ready,clear,low,0,Northwind Supplies,7139,3256,PO-4730
+over-threshold,clear,high,0,Summit Cloud Services,7140,9363,PO-4141
+over-threshold,clear,high,0,Northwind Supplies,7141,8124,PO-4066
+duplicate-suspect,clear,high,0,Prairie Paper Goods,7045,3157,PO-4749
+approve-ready,clear,high,0,Northwind Supplies,7143,3327,PO-4358
+approve-ready,ambiguous,low,0,Northwind Supplies,7144,1969,PO-4691
+approve-ready,clear,low,0,Prairie Paper Goods,7145,785,PO-4297
+approve-ready,clear,high,1,Northwind Supplies,7146,514,PO-4417
+duplicate-suspect,clear,high,1,Northwind Supplies,7059,195,PO-4387
+missing-po,clear,low,0,Blue Peak Logistics,7148,3460,
+approve-ready,ambiguous,high,1,Blue Peak Logistics,7149,523,PO-4165
+missing-po,clear,high,0,Blue Peak Logistics,7150,4341,
+missing-po,clear,low,0,Blue Peak Logistics,7151,1181,
+missing-po,clear,low,0,Northwind Supplies,7152,3581,
+missing-po,clear,low,0,Northwind Supplies,7153,1271,
+duplicate-suspect,clear,low,0,Blue Peak Logistics,7026,2464,PO-4802
+over-threshold,clear,low,0,Northwind Supplies,7155,8134,PO-4078
+approve-ready,clear,low,0,Prairie Paper Goods,7156,2306,PO-4413
+over-threshold,clear,medium,0,Harbor Office Co,7157,6659,PO-4763
+duplicate-suspect,clear,low,0,Northwind Supplies,7016,2502,PO-4455
+over-threshold,clear,low,0,Blue Peak Logistics,7159,7733,PO-4596
+approve-ready,ambiguous,medium,0,Harbor Office Co,7160,1861,PO-4043
+approve-ready,ambiguous,medium,0,Prairie Paper Goods,7161,1941,PO-4251
+duplicate-suspect,clear,high,0,Prairie Paper Goods,7145,785,PO-4104
+missing-po,clear,medium,1,Harbor Office Co,7163,1817,
+approve-ready,ambiguous,medium,0,Northwind Supplies,7164,2795,PO-4479
+duplicate-suspect,clear,low,0,Northwind Supplies,7025,1818,PO-4707
+missing-po,clear,low,0,Northwind Supplies,7166,4310,
+approve-ready,clear,low,0,Summit Cloud Services,7167,3726,PO-4540
+approve-ready,clear,medium,0,Prairie Paper Goods,7168,166,PO-4630
+approve-ready,ambiguous,medium,0,Harbor Office Co,7169,3277,PO-4177
+duplicate-suspect,clear,low,0,Blue Peak Logistics,7066,2352,PO-4755
+approve-ready,clear,medium,0,Prairie Paper Goods,7171,1285,PO-4664
+over-threshold,clear,low,0,Prairie Paper Goods,7172,9254,PO-4820
+approve-ready,clear,low,0,Summit Cloud Services,7173,1753,PO-4792
+missing-po,clear,low,0,Harbor Office Co,7174,1052,
+over-threshold,clear,medium,0,Harbor Office Co,7175,8668,PO-4125
+missing-po,clear,low,0,Blue Peak Logistics,7176,4063,
+approve-ready,clear,low,0,Harbor Office Co,7177,3003,PO-4675
+approve-ready,clear,medium,1,Blue Peak Logistics,7178,307,PO-4833
+approve-ready,clear,high,0,Blue Peak Logistics,7179,1990,PO-4685
+approve-ready,clear,high,0,Prairie Paper Goods,7180,1677,PO-4604
+over-threshold,clear,high,1,Blue Peak Logistics,7181,7280,PO-4756
+missing-po,clear,low,0,Harbor Office Co,7182,1717,
+approve-ready,ambiguous,high,0,Northwind Supplies,7183,2691,PO-4198
+missing-po,clear,medium,1,Blue Peak Logistics,7184,686,
+over-threshold,clear,low,0,Blue Peak Logistics,7185,9063,PO-4356
+approve-ready,clear,medium,0,Harbor Office Co,7186,1386,PO-4655
+approve-ready,clear,low,0,Summit Cloud Services,7187,2321,PO-4093
+approve-ready,clear,low,0,Harbor Office Co,7188,3329,PO-4626
+approve-ready,clear,medium,0,Harbor Office Co,7189,3642,PO-4488
+duplicate-suspect,clear,high,0,Northwind Supplies,7112,1014,PO-4827
+missing-po,clear,medium,0,Blue Peak Logistics,7191,1163,
+duplicate-suspect,clear,medium,0,Prairie Paper Goods,7171,1285,PO-4545
+missing-po,clear,medium,0,Blue Peak Logistics,7193,1517,
+missing-po,clear,low,0,Harbor Office Co,7194,3542,
+missing-po,clear,high,0,Summit Cloud Services,7195,4322,
+approve-ready,clear,medium,0,Northwind Supplies,7196,3978,PO-4337
+duplicate-suspect,clear,high,0,Northwind Supplies,7019,1461,PO-4086
+duplicate-suspect,ambiguous,medium,0,Summit Cloud Services,7043,396,PO-4067
+approve-ready,clear,medium,0,Blue Peak Logistics,7199,781,PO-4442
+approve-ready,clear,high,0,Northwind Supplies,7200,2819,PO-4534
+missing-po,clear,low,0,Blue Peak Logistics,7201,1291,
+approve-ready,clear,low,0,Blue Peak Logistics,7202,2000,PO-4822
+approve-ready,clear,low,0,Summit Cloud Services,7203,1388,PO-4165
+duplicate-suspect,clear,medium,0,Prairie Paper Goods,7168,166,PO-4191
+missing-po,clear,low,0,Harbor Office Co,7205,4278,
+approve-ready,clear,high,1,Prairie Paper Goods,7206,475,PO-4097
+over-threshold,clear,low,0,Harbor Office Co,7207,8448,PO-4852
+approve-ready,clear,low,0,Blue Peak Logistics,7208,2491,PO-4396
+over-threshold,clear,high,1,Prairie Paper Goods,7209,9211,PO-4479
+approve-ready,clear,low,0,Blue Peak Logistics,7210,2404,PO-4536
+over-threshold,ambiguous,medium,0,Northwind Supplies,7211,9393,PO-4680
+over-threshold,clear,medium,0,Harbor Office Co,7212,9216,PO-4469
+missing-po,ambiguous,medium,0,Harbor Office Co,7213,1094,
+approve-ready,clear,low,0,Summit Cloud Services,7214,2645,PO-4343
+over-threshold,ambiguous,high,0,Harbor Office Co,7215,9189,PO-4016
+approve-ready,ambiguous,low,0,Summit Cloud Services,7216,2818,PO-4077
+missing-po,ambiguous,medium,0,Northwind Supplies,7217,1760,
+approve-ready,clear,medium,1,Summit Cloud Services,7218,2122,PO-4555
+approve-ready,clear,low,0,Prairie Paper Goods,7219,2498,PO-4748
+approve-ready,ambiguous,medium,0,Prairie Paper Goods,7220,2662,PO-4360
+over-threshold,clear,low,0,Blue Peak Logistics,7221,7372,PO-4195
+missing-po,clear,medium,0,Summit Cloud Services,7222,3337,
+approve-ready,clear,low,0,Blue Peak Logistics,7223,286,PO-4893
+approve-ready,clear,low,0,Northwind Supplies,7224,989,PO-4307
+missing-po,clear,low,0,Harbor Office Co,7225,1918,
+over-threshold,clear,high,1,Prairie Paper Goods,7226,7367,PO-4409
+over-threshold,clear,high,1,Harbor Office Co,7227,7798,PO-4365
+missing-po,ambiguous,medium,0,Blue Peak Logistics,7228,2389,
+approve-ready,clear,low,0,Summit Cloud Services,7229,821,PO-4594
+over-threshold,ambiguous,medium,0,Summit Cloud Services,7230,6554,PO-4893
+duplicate-suspect,clear,high,0,Harbor Office Co,7121,667,PO-4201
+over-threshold,ambiguous,medium,0,Northwind Supplies,7232,6838,PO-4681
+missing-po,ambiguous,medium,0,Blue Peak Logistics,7233,4322,
+missing-po,clear,medium,0,Harbor Office Co,7234,2692,
+approve-ready,clear,high,1,Harbor Office Co,7235,1703,PO-4656
+duplicate-suspect,clear,low,0,Harbor Office Co,7061,2222,PO-4709
+duplicate-suspect,clear,low,0,Blue Peak Logistics,7223,286,PO-4315
+approve-ready,ambiguous,low,0,Summit Cloud Services,7238,3697,PO-4550
+approve-ready,clear,high,0,Blue Peak Logistics,7239,1188,PO-4866
+missing-po,clear,medium,1,Prairie Paper Goods,7240,2979,
+missing-po,clear,medium,0,Prairie Paper Goods,7241,4135,
+missing-po,ambiguous,low,0,Prairie Paper Goods,7242,3817,
+approve-ready,clear,high,0,Prairie Paper Goods,7243,889,PO-4812
+approve-ready,clear,high,0,Blue Peak Logistics,7244,1083,PO-4622
+missing-po,ambiguous,low,0,Prairie Paper Goods,7245,3191,
+over-threshold,clear,low,0,Prairie Paper Goods,7246,7086,PO-4087
+approve-ready,clear,medium,1,Summit Cloud Services,7247,3183,PO-4194
+over-threshold,clear,high,1,Prairie Paper Goods,7248,8055,PO-4228
+approve-ready,clear,low,0,Northwind Supplies,7249,484,PO-4790
+duplicate-suspect,clear,high,0,Harbor Office Co,7127,969,PO-4648
+over-threshold,clear,high,1,Harbor Office Co,7251,8811,PO-4691
+missing-po,clear,medium,0,Prairie Paper Goods,7252,2212,
+approve-ready,clear,low,0,Summit Cloud Services,7253,3263,PO-4082
+approve-ready,clear,medium,1,Northwind Supplies,7254,1759,PO-4260
+missing-po,ambiguous,low,0,Harbor Office Co,7255,1636,
+over-threshold,ambiguous,low,0,Prairie Paper Goods,7256,7210,PO-4451
+duplicate-suspect,clear,medium,1,Summit Cloud Services,7041,279,PO-4864
+approve-ready,ambiguous,high,0,Northwind Supplies,7258,2493,PO-4197
+over-threshold,clear,high,1,Blue Peak Logistics,7259,8238,PO-4062
+approve-ready,ambiguous,low,0,Northwind Supplies,7260,3913,PO-4000
+missing-po,ambiguous,low,0,Prairie Paper Goods,7261,762,
+missing-po,ambiguous,low,0,Blue Peak Logistics,7262,2548,
+duplicate-suspect,clear,medium,0,Northwind Supplies,7146,514,PO-4622
+duplicate-suspect,clear,low,0,Prairie Paper Goods,7077,134,PO-4737
+approve-ready,clear,low,0,Summit Cloud Services,7265,1629,PO-4872
+over-threshold,clear,medium,1,Blue Peak Logistics,7266,7175,PO-4326
+duplicate-suspect,clear,low,0,Harbor Office Co,7186,1386,PO-4505
+duplicate-suspect,ambiguous,low,0,Northwind Supplies,7200,2819,PO-4232
+approve-ready,clear,medium,0,Summit Cloud Services,7269,1419,PO-4344
+approve-ready,ambiguous,high,1,Northwind Supplies,7270,2264,PO-4066
+approve-ready,clear,low,0,Prairie Paper Goods,7271,116,PO-4746
+approve-ready,clear,low,0,Harbor Office Co,7272,3758,PO-4796
+approve-ready,clear,high,0,Blue Peak Logistics,7273,1016,PO-4269
+approve-ready,clear,medium,1,Northwind Supplies,7274,406,PO-4000
+approve-ready,clear,medium,0,Blue Peak Logistics,7275,268,PO-4457
+approve-ready,clear,medium,0,Northwind Supplies,7276,2997,PO-4655
+duplicate-suspect,ambiguous,low,0,Harbor Office Co,7061,2222,PO-4535
+over-threshold,clear,high,0,Harbor Office Co,7278,8992,PO-4509
+missing-po,ambiguous,high,1,Summit Cloud Services,7279,3203,
+approve-ready,clear,low,0,Summit Cloud Services,7280,1915,PO-4649
+approve-ready,ambiguous,medium,0,Prairie Paper Goods,7281,1962,PO-4842
+over-threshold,clear,high,0,Summit Cloud Services,7282,9074,PO-4152
+missing-po,ambiguous,low,0,Summit Cloud Services,7283,465,
+over-threshold,clear,low,0,Harbor Office Co,7284,7532,PO-4791
+duplicate-suspect,clear,low,0,Blue Peak Logistics,7244,1083,PO-4569
+missing-po,ambiguous,low,0,Summit Cloud Services,7286,4213,
+approve-ready,ambiguous,low,0,Blue Peak Logistics,7287,1065,PO-4344
+duplicate-suspect,clear,high,1,Blue Peak Logistics,7086,1104,PO-4244
+approve-ready,clear,low,0,Prairie Paper Goods,7289,2722,PO-4044
+duplicate-suspect,clear,low,0,Northwind Supplies,7016,2502,PO-4404
+over-threshold,clear,high,0,Summit Cloud Services,7291,7165,PO-4633
+over-threshold,clear,low,0,Summit Cloud Services,7292,9259,PO-4036
+approve-ready,ambiguous,medium,0,Harbor Office Co,7293,1902,PO-4891
+duplicate-suspect,clear,medium,0,Summit Cloud Services,7216,2818,PO-4852
+approve-ready,clear,high,1,Harbor Office Co,7295,2140,PO-4335
+approve-ready,clear,low,0,Harbor Office Co,7296,444,PO-4378
+approve-ready,clear,medium,1,Harbor Office Co,7297,3859,PO-4389
+over-threshold,clear,medium,0,Northwind Supplies,7298,8245,PO-4174
+approve-ready,clear,low,0,Blue Peak Logistics,7299,1316,PO-4333
+approve-ready,clear,medium,0,Northwind Supplies,7300,383,PO-4293
+duplicate-suspect,ambiguous,low,0,Prairie Paper Goods,7042,2698,PO-4466
+over-threshold,clear,medium,0,Northwind Supplies,7302,7362,PO-4450
+over-threshold,clear,low,0,Summit Cloud Services,7303,8371,PO-4109
+missing-po,clear,medium,1,Harbor Office Co,7304,465,
+duplicate-suspect,clear,high,1,Prairie Paper Goods,7220,2662,PO-4658
+approve-ready,clear,low,0,Northwind Supplies,7306,3062,PO-4628
+approve-ready,clear,high,0,Prairie Paper Goods,7307,3565,PO-4755
+approve-ready,clear,low,0,Harbor Office Co,7308,3772,PO-4265
+over-threshold,clear,high,0,Prairie Paper Goods,7309,8200,PO-4279
+approve-ready,clear,medium,1,Northwind Supplies,7310,3151,PO-4075
+approve-ready,clear,high,1,Harbor Office Co,7311,3980,PO-4498
+missing-po,clear,medium,1,Northwind Supplies,7312,3973,
+approve-ready,clear,high,1,Harbor Office Co,7313,3129,PO-4089
+approve-ready,ambiguous,low,0,Summit Cloud Services,7314,664,PO-4135
+approve-ready,ambiguous,medium,0,Harbor Office Co,7315,1335,PO-4622
+approve-ready,clear,high,1,Prairie Paper Goods,7316,653,PO-4407
+missing-po,ambiguous,medium,0,Summit Cloud Services,7317,732,
+over-threshold,clear,medium,1,Prairie Paper Goods,7318,7804,PO-4104
+approve-ready,clear,low,0,Blue Peak Logistics,7319,674,PO-4421
+approve-ready,clear,medium,1,Blue Peak Logistics,7320,1279,PO-4420
+approve-ready,clear,high,0,Harbor Office Co,7321,3269,PO-4404
+approve-ready,clear,low,0,Blue Peak Logistics,7322,979,PO-4035
+approve-ready,clear,low,0,Summit Cloud Services,7323,1171,PO-4361
+approve-ready,clear,medium,0,Prairie Paper Goods,7324,3449,PO-4680
+approve-ready,clear,medium,1,Prairie Paper Goods,7325,590,PO-4408
+duplicate-suspect,clear,high,1,Blue Peak Logistics,7178,307,PO-4889
+approve-ready,clear,low,0,Prairie Paper Goods,7327,2670,PO-4343
+approve-ready,clear,low,0,Prairie Paper Goods,7328,3724,PO-4148
+missing-po,clear,medium,0,Harbor Office Co,7329,720,
+over-threshold,clear,medium,1,Prairie Paper Goods,7330,9061,PO-4749
+approve-ready,clear,medium,0,Prairie Paper Goods,7331,945,PO-4333
+duplicate-suspect,clear,low,0,Blue Peak Logistics,7319,674,PO-4216
+duplicate-suspect,clear,high,1,Prairie Paper Goods,7171,1285,PO-4331
+missing-po,clear,low,0,Harbor Office Co,7334,3974,
+approve-ready,clear,medium,0,Prairie Paper Goods,7335,2804,PO-4116
+duplicate-suspect,clear,medium,1,Blue Peak Logistics,7040,1412,PO-4400
+duplicate-suspect,ambiguous,low,0,Summit Cloud Services,7247,3183,PO-4034
+approve-ready,clear,medium,0,Harbor Office Co,7338,1790,PO-4658
+duplicate-suspect,clear,low,0,Prairie Paper Goods,7335,2804,PO-4015
+missing-po,clear,low,0,Blue Peak Logistics,7340,4285,
+approve-ready,clear,low,0,Summit Cloud Services,7341,2378,PO-4098
+approve-ready,clear,high,0,Northwind Supplies,7342,1609,PO-4541
+approve-ready,clear,high,1,Northwind Supplies,7343,2789,PO-4535
+approve-ready,ambiguous,medium,0,Prairie Paper Goods,7344,543,PO-4710
+over-threshold,clear,low,0,Harbor Office Co,7345,8391,PO-4474
+over-threshold,ambiguous,medium,0,Summit Cloud Services,7346,6668,PO-4610
+approve-ready,clear,medium,1,Northwind Supplies,7347,2319,PO-4754
+duplicate-suspect,clear,medium,1,Northwind Supplies,7260,3913,PO-4272
+duplicate-suspect,clear,high,1,Blue Peak Logistics,7319,674,PO-4075
+over-threshold,clear,high,0,Northwind Supplies,7350,6030,PO-4314
+over-threshold,clear,high,0,Summit Cloud Services,7351,8279,PO-4061
+approve-ready,ambiguous,high,1,Prairie Paper Goods,7352,2738,PO-4565
+missing-po,ambiguous,high,0,Summit Cloud Services,7353,212,
+approve-ready,clear,low,0,Summit Cloud Services,7354,1772,PO-4486
+approve-ready,clear,medium,1,Summit Cloud Services,7355,1882,PO-4030
+missing-po,ambiguous,low,0,Blue Peak Logistics,7356,2404,
+missing-po,clear,high,1,Northwind Supplies,7357,194,
+over-threshold,clear,low,0,Prairie Paper Goods,7358,7065,PO-4290
+duplicate-suspect,clear,medium,1,Summit Cloud Services,7265,1629,PO-4316
+approve-ready,clear,low,0,Northwind Supplies,7360,2168,PO-4699
+over-threshold,clear,medium,1,Summit Cloud Services,7361,6750,PO-4868
+approve-ready,clear,medium,1,Northwind Supplies,7362,174,PO-4047
+approve-ready,ambiguous,medium,0,Harbor Office Co,7363,619,PO-4623
+approve-ready,clear,low,0,Northwind Supplies,7364,758,PO-4875
+approve-ready,clear,low,0,Northwind Supplies,7365,804,PO-4736
+approve-ready,clear,high,0,Summit Cloud Services,7366,934,PO-4196
+approve-ready,clear,low,0,Prairie Paper Goods,7367,3521,PO-4061
+approve-ready,clear,low,0,Summit Cloud Services,7368,2682,PO-4445
+approve-ready,clear,high,0,Prairie Paper Goods,7369,417,PO-4866
+approve-ready,clear,low,0,Blue Peak Logistics,7370,240,PO-4278
+approve-ready,ambiguous,medium,0,Summit Cloud Services,7371,698,PO-4185
+missing-po,clear,high,1,Prairie Paper Goods,7372,2201,
+approve-ready,clear,medium,1,Summit Cloud Services,7373,960,PO-4260
+missing-po,clear,high,0,Blue Peak Logistics,7374,4305,
+over-threshold,ambiguous,high,1,Summit Cloud Services,7375,6661,PO-4203
+over-threshold,ambiguous,high,1,Harbor Office Co,7376,8631,PO-4207
+approve-ready,clear,high,0,Northwind Supplies,7377,1012,PO-4673
+over-threshold,clear,medium,0,Harbor Office Co,7378,8084,PO-4663
+approve-ready,clear,medium,0,Prairie Paper Goods,7379,2467,PO-4846
+approve-ready,clear,low,0,Prairie Paper Goods,7380,2519,PO-4223
+missing-po,clear,low,0,Northwind Supplies,7381,3312,
+approve-ready,clear,high,1,Harbor Office Co,7382,3281,PO-4256
+approve-ready,clear,low,0,Prairie Paper Goods,7383,2871,PO-4565
+approve-ready,clear,medium,1,Blue Peak Logistics,7384,3707,PO-4705
+approve-ready,clear,medium,0,Prairie Paper Goods,7385,2931,PO-4050
+approve-ready,clear,medium,0,Northwind Supplies,7386,2826,PO-4810
+duplicate-suspect,clear,medium,1,Northwind Supplies,7059,195,PO-4500
+duplicate-suspect,clear,medium,1,Summit Cloud Services,7229,821,PO-4145
+approve-ready,ambiguous,low,0,Prairie Paper Goods,7389,1987,PO-4123
+duplicate-suspect,clear,low,0,Summit Cloud Services,7014,773,PO-4237
+approve-ready,clear,high,0,Prairie Paper Goods,7391,2446,PO-4089
+duplicate-suspect,clear,high,0,Prairie Paper Goods,7324,3449,PO-4840
+missing-po,clear,high,0,Harbor Office Co,7393,929,
+missing-po,clear,medium,1,Northwind Supplies,7394,786,
+approve-ready,clear,low,0,Northwind Supplies,7395,3634,PO-4877
+missing-po,ambiguous,low,0,Blue Peak Logistics,7396,3660,
+missing-po,clear,high,1,Blue Peak Logistics,7397,2280,
+missing-po,clear,low,0,Summit Cloud Services,7398,1584,
+approve-ready,ambiguous,medium,0,Harbor Office Co,7399,1917,PO-4415
+approve-ready,clear,medium,1,Summit Cloud Services,7400,985,PO-4278
+duplicate-suspect,clear,low,0,Northwind Supplies,7276,2997,PO-4227
+approve-ready,clear,high,0,Prairie Paper Goods,7402,2716,PO-4538
+missing-po,clear,low,0,Blue Peak Logistics,7403,2862,
+approve-ready,clear,medium,1,Prairie Paper Goods,7404,1943,PO-4853
+approve-ready,clear,low,0,Summit Cloud Services,7405,2902,PO-4796
+over-threshold,ambiguous,low,0,Summit Cloud Services,7406,8201,PO-4247
+approve-ready,clear,medium,0,Blue Peak Logistics,7407,1566,PO-4611
+duplicate-suspect,clear,medium,0,Harbor Office Co,7189,3642,PO-4318
+approve-ready,clear,medium,0,Northwind Supplies,7409,3326,PO-4387
+approve-ready,clear,medium,1,Prairie Paper Goods,7410,2037,PO-4817
+over-threshold,clear,high,1,Blue Peak Logistics,7411,8932,PO-4838
+over-threshold,clear,medium,1,Northwind Supplies,7412,6209,PO-4810
+approve-ready,clear,low,0,Harbor Office Co,7413,1096,PO-4507
+missing-po,clear,medium,0,Blue Peak Logistics,7414,2563,
+over-threshold,clear,high,0,Prairie Paper Goods,7415,7810,PO-4653
+approve-ready,ambiguous,high,1,Harbor Office Co,7416,3272,PO-4527
+approve-ready,ambiguous,medium,0,Northwind Supplies,7417,2760,PO-4539
+over-threshold,clear,low,0,Prairie Paper Goods,7418,8325,PO-4145
+approve-ready,clear,low,0,Blue Peak Logistics,7419,3550,PO-4250
+duplicate-suspect,clear,high,1,Summit Cloud Services,7032,3223,PO-4439
+duplicate-suspect,clear,low,0,Prairie Paper Goods,7325,590,PO-4820
+approve-ready,clear,low,0,Prairie Paper Goods,7422,1741,PO-4452
+over-threshold,clear,low,0,Summit Cloud Services,7423,9143,PO-4581
+approve-ready,clear,medium,0,Summit Cloud Services,7424,3099,PO-4464
+duplicate-suspect,clear,low,0,Harbor Office Co,7416,3272,PO-4519
+duplicate-suspect,clear,low,0,Summit Cloud Services,7355,1882,PO-4519
+approve-ready,ambiguous,low,0,Harbor Office Co,7427,2914,PO-4085
+approve-ready,clear,low,0,Summit Cloud Services,7428,529,PO-4680
+approve-ready,clear,high,0,Harbor Office Co,7429,1134,PO-4126
+approve-ready,clear,medium,1,Blue Peak Logistics,7430,3131,PO-4039
+approve-ready,clear,medium,1,Prairie Paper Goods,7431,743,PO-4547
+duplicate-suspect,clear,medium,0,Summit Cloud Services,7265,1629,PO-4673
+over-threshold,clear,high,1,Summit Cloud Services,7433,7759,PO-4595
+duplicate-suspect,ambiguous,medium,0,Northwind Supplies,7362,174,PO-4662
+approve-ready,clear,low,0,Northwind Supplies,7435,1721,PO-4076
+approve-ready,clear,low,0,Blue Peak Logistics,7436,1715,PO-4824
+over-threshold,clear,medium,1,Northwind Supplies,7437,6813,PO-4624
+over-threshold,clear,low,0,Summit Cloud Services,7438,8239,PO-4875
+over-threshold,clear,low,0,Blue Peak Logistics,7439,6110,PO-4430
+approve-ready,clear,medium,0,Summit Cloud Services,7440,3414,PO-4740
+approve-ready,clear,medium,1,Harbor Office Co,7441,1970,PO-4650
+approve-ready,clear,high,0,Summit Cloud Services,7442,216,PO-4846
+missing-po,clear,medium,1,Blue Peak Logistics,7443,3769,
+duplicate-suspect,clear,low,0,Harbor Office Co,7235,1703,PO-4780
+duplicate-suspect,clear,medium,1,Northwind Supplies,7274,406,PO-4825
+approve-ready,clear,medium,0,Prairie Paper Goods,7446,1154,PO-4705
+approve-ready,clear,low,0,Harbor Office Co,7447,1229,PO-4722
+duplicate-suspect,clear,high,0,Northwind Supplies,7365,804,PO-4263
+approve-ready,clear,low,0,Summit Cloud Services,7449,2577,PO-4349
+missing-po,clear,low,0,Summit Cloud Services,7450,2183,
+approve-ready,clear,low,0,Summit Cloud Services,7451,1698,PO-4367
+over-threshold,clear,low,0,Blue Peak Logistics,7452,6828,PO-4381
+duplicate-suspect,clear,medium,0,Northwind Supplies,7417,2760,PO-4133
+over-threshold,ambiguous,high,1,Harbor Office Co,7454,6876,PO-4228
+approve-ready,clear,high,0,Summit Cloud Services,7455,3719,PO-4009
+approve-ready,clear,medium,1,Northwind Supplies,7456,1398,PO-4380
+approve-ready,clear,low,0,Prairie Paper Goods,7457,1770,PO-4842
+approve-ready,clear,high,1,Harbor Office Co,7458,3561,PO-4761
+approve-ready,clear,low,0,Blue Peak Logistics,7459,2665,PO-4474
+approve-ready,clear,low,0,Summit Cloud Services,7460,2464,PO-4604
+approve-ready,clear,low,0,Prairie Paper Goods,7461,3377,PO-4198
+approve-ready,ambiguous,medium,0,Prairie Paper Goods,7462,3579,PO-4161
+approve-ready,clear,low,0,Blue Peak Logistics,7463,3211,PO-4868
+approve-ready,ambiguous,low,0,Harbor Office Co,7464,784,PO-4176
+over-threshold,clear,medium,1,Prairie Paper Goods,7465,7675,PO-4614
+duplicate-suspect,clear,low,0,Northwind Supplies,7260,3913,PO-4375
+approve-ready,clear,low,0,Prairie Paper Goods,7467,1287,PO-4383
+approve-ready,clear,high,1,Harbor Office Co,7468,472,PO-4801
+approve-ready,clear,low,0,Harbor Office Co,7469,1259,PO-4835
+over-threshold,clear,medium,0,Northwind Supplies,7470,6662,PO-4031
+approve-ready,clear,high,0,Summit Cloud Services,7471,2460,PO-4527
+missing-po,clear,medium,1,Blue Peak Logistics,7472,3195,
+approve-ready,clear,medium,0,Harbor Office Co,7473,3869,PO-4896
+approve-ready,clear,low,0,Harbor Office Co,7474,3057,PO-4691
+missing-po,ambiguous,low,0,Summit Cloud Services,7475,1770,
+over-threshold,clear,medium,0,Prairie Paper Goods,7476,6167,PO-4184
+missing-po,clear,low,0,Harbor Office Co,7477,937,
+duplicate-suspect,clear,low,0,Harbor Office Co,7427,2914,PO-4278
+approve-ready,clear,low,0,Summit Cloud Services,7479,3053,PO-4010
+over-threshold,clear,low,0,Blue Peak Logistics,7480,7426,PO-4691
+missing-po,clear,low,0,Blue Peak Logistics,7481,3717,
+approve-ready,clear,low,0,Northwind Supplies,7482,2552,PO-4512
+approve-ready,clear,low,0,Northwind Supplies,7483,3408,PO-4112
+approve-ready,clear,low,0,Harbor Office Co,7484,3475,PO-4220
+approve-ready,clear,low,0,Blue Peak Logistics,7485,603,PO-4442
+approve-ready,clear,low,0,Summit Cloud Services,7486,700,PO-4064
+over-threshold,clear,medium,1,Prairie Paper Goods,7487,6444,PO-4085
+missing-po,clear,medium,0,Blue Peak Logistics,7488,2166,
+over-threshold,clear,high,0,Harbor Office Co,7489,7661,PO-4196
+missing-po,clear,high,1,Prairie Paper Goods,7490,3803,
+approve-ready,clear,medium,0,Northwind Supplies,7491,549,PO-4547
+missing-po,clear,high,0,Blue Peak Logistics,7492,1395,
+over-threshold,clear,medium,1,Harbor Office Co,7493,8937,PO-4885
+over-threshold,clear,low,0,Harbor Office Co,7494,8050,PO-4829
+over-threshold,clear,high,0,Northwind Supplies,7495,8935,PO-4046
+missing-po,ambiguous,low,0,Prairie Paper Goods,7496,3369,
+approve-ready,clear,high,1,Summit Cloud Services,7497,3950,PO-4436
+missing-po,clear,low,0,Harbor Office Co,7498,2589,
+over-threshold,clear,low,0,Summit Cloud Services,7499,6179,PO-4292
+approve-ready,clear,medium,0,Blue Peak Logistics,7500,2202,PO-4341
+approve-ready,clear,low,0,Harbor Office Co,7501,1580,PO-4668
+approve-ready,clear,medium,0,Blue Peak Logistics,7502,590,PO-4186
+duplicate-suspect,clear,medium,0,Prairie Paper Goods,7383,2871,PO-4311
+approve-ready,clear,low,0,Northwind Supplies,7504,1250,PO-4886
+approve-ready,ambiguous,high,1,Summit Cloud Services,7505,1270,PO-4657
+missing-po,clear,low,0,Blue Peak Logistics,7506,1915,
+approve-ready,clear,medium,0,Blue Peak Logistics,7507,2280,PO-4743
+approve-ready,clear,low,0,Summit Cloud Services,7508,3208,PO-4528
+duplicate-suspect,clear,low,0,Prairie Paper Goods,7379,2467,PO-4672
+missing-po,clear,high,0,Harbor Office Co,7510,2904,
+approve-ready,clear,medium,0,Harbor Office Co,7511,830,PO-4817
+approve-ready,clear,medium,1,Summit Cloud Services,7512,2803,PO-4681
+duplicate-suspect,clear,high,1,Prairie Paper Goods,7402,2716,PO-4646
+approve-ready,clear,high,1,Harbor Office Co,7514,272,PO-4361
+approve-ready,clear,low,0,Summit Cloud Services,7515,2680,PO-4046
+over-threshold,clear,high,0,Northwind Supplies,7516,8775,PO-4736
+approve-ready,clear,low,0,Harbor Office Co,7517,3197,PO-4849
+over-threshold,ambiguous,high,1,Blue Peak Logistics,7518,8092,PO-4294
+approve-ready,clear,low,0,Summit Cloud Services,7519,2158,PO-4449
+duplicate-suspect,clear,high,0,Blue Peak Logistics,7149,523,PO-4022
+over-threshold,clear,low,0,Prairie Paper Goods,7521,7700,PO-4178
+approve-ready,clear,medium,1,Harbor Office Co,7522,1701,PO-4373
+approve-ready,clear,medium,1,Northwind Supplies,7523,1661,PO-4784
+approve-ready,clear,high,1,Summit Cloud Services,7524,3056,PO-4106
+approve-ready,clear,high,1,Summit Cloud Services,7525,1023,PO-4021
+over-threshold,clear,high,0,Harbor Office Co,7526,6298,PO-4147
+missing-po,clear,medium,1,Blue Peak Logistics,7527,3126,
+approve-ready,ambiguous,low,0,Harbor Office Co,7528,1386,PO-4263
+over-threshold,ambiguous,low,0,Prairie Paper Goods,7529,7984,PO-4576
+missing-po,clear,low,0,Northwind Supplies,7530,584,
+approve-ready,ambiguous,medium,0,Prairie Paper Goods,7531,3969,PO-4755
+missing-po,clear,low,0,Prairie Paper Goods,7532,798,
+missing-po,clear,medium,0,Blue Peak Logistics,7533,950,
+duplicate-suspect,ambiguous,medium,0,Harbor Office Co,7169,3277,PO-4661
+duplicate-suspect,clear,medium,0,Northwind Supplies,7023,2892,PO-4596
+approve-ready,clear,medium,0,Blue Peak Logistics,7536,2053,PO-4726
+approve-ready,clear,low,0,Blue Peak Logistics,7537,1484,PO-4264
+approve-ready,clear,high,0,Prairie Paper Goods,7538,3233,PO-4553
+approve-ready,ambiguous,low,0,Harbor Office Co,7539,3108,PO-4662
+approve-ready,ambiguous,high,0,Blue Peak Logistics,7540,3169,PO-4053
+duplicate-suspect,clear,medium,0,Harbor Office Co,7177,3003,PO-4776
+missing-po,clear,medium,1,Harbor Office Co,7542,4400,
+duplicate-suspect,clear,high,0,Summit Cloud Services,7508,3208,PO-4135
+duplicate-suspect,ambiguous,low,0,Blue Peak Logistics,7199,781,PO-4435
+missing-po,clear,medium,0,Summit Cloud Services,7545,3376,
+over-threshold,clear,medium,1,Blue Peak Logistics,7546,8494,PO-4241
+duplicate-suspect,clear,low,0,Harbor Office Co,7528,1386,PO-4125
+approve-ready,clear,medium,0,Harbor Office Co,7548,1879,PO-4672
+over-threshold,clear,low,0,Northwind Supplies,7549,9159,PO-4281
+approve-ready,clear,low,0,Harbor Office Co,7550,450,PO-4627
+approve-ready,clear,medium,1,Harbor Office Co,7551,520,PO-4835
+approve-ready,clear,low,0,Prairie Paper Goods,7552,2341,PO-4363
+over-threshold,clear,low,0,Summit Cloud Services,7553,7373,PO-4087
+duplicate-suspect,ambiguous,high,1,Summit Cloud Services,7508,3208,PO-4597
+over-threshold,ambiguous,medium,0,Northwind Supplies,7555,6816,PO-4535
+approve-ready,clear,high,0,Northwind Supplies,7556,1187,PO-4793
+over-threshold,clear,low,0,Summit Cloud Services,7557,7528,PO-4302
+missing-po,clear,low,0,Summit Cloud Services,7558,172,
+over-threshold,ambiguous,high,1,Northwind Supplies,7559,7340,PO-4682
+approve-ready,clear,low,0,Prairie Paper Goods,7560,706,PO-4855
+approve-ready,ambiguous,medium,0,Blue Peak Logistics,7561,2527,PO-4868
+over-threshold,clear,low,0,Blue Peak Logistics,7562,8914,PO-4866
+approve-ready,clear,high,1,Prairie Paper Goods,7563,874,PO-4053
+over-threshold,ambiguous,medium,0,Summit Cloud Services,7564,7975,PO-4630
+approve-ready,clear,low,0,Northwind Supplies,7565,1149,PO-4011
+duplicate-suspect,ambiguous,low,0,Prairie Paper Goods,7389,1987,PO-4420
+approve-ready,ambiguous,low,0,Harbor Office Co,7567,1452,PO-4696
+approve-ready,ambiguous,high,0,Harbor Office Co,7568,3057,PO-4561
+over-threshold,ambiguous,low,0,Blue Peak Logistics,7569,7269,PO-4728
+duplicate-suspect,clear,low,0,Prairie Paper Goods,7410,2037,PO-4659
+approve-ready,clear,medium,0,Blue Peak Logistics,7571,775,PO-4477
+duplicate-suspect,ambiguous,medium,0,Northwind Supplies,7417,2760,PO-4665
+missing-po,clear,medium,1,Blue Peak Logistics,7573,1731,
+over-threshold,clear,medium,1,Northwind Supplies,7574,8382,PO-4345
+missing-po,ambiguous,medium,0,Blue Peak Logistics,7575,3008,
+missing-po,clear,low,0,Blue Peak Logistics,7576,1285,
+over-threshold,ambiguous,medium,0,Harbor Office Co,7577,8460,PO-4025
+duplicate-suspect,clear,medium,1,Summit Cloud Services,7035,2564,PO-4167
+approve-ready,clear,high,0,Harbor Office Co,7579,1826,PO-4098
+approve-ready,clear,low,0,Blue Peak Logistics,7580,1933,PO-4802
+duplicate-suspect,clear,high,1,Harbor Office Co,7338,1790,PO-4568
+over-threshold,clear,high,1,Blue Peak Logistics,7582,6107,PO-4862
+approve-ready,clear,medium,1,Blue Peak Logistics,7583,1318,PO-4654
+over-threshold,ambiguous,high,0,Summit Cloud Services,7584,7194,PO-4051
+approve-ready,clear,medium,1,Harbor Office Co,7585,2935,PO-4348
+over-threshold,ambiguous,high,0,Summit Cloud Services,7586,6315,PO-4227
+over-threshold,clear,medium,0,Harbor Office Co,7587,7419,PO-4503
+approve-ready,clear,high,1,Summit Cloud Services,7588,1785,PO-4547
+duplicate-suspect,clear,high,1,Harbor Office Co,7010,2257,PO-4696
+approve-ready,clear,high,0,Prairie Paper Goods,7590,2258,PO-4440
+approve-ready,ambiguous,low,0,Summit Cloud Services,7591,652,PO-4061
+duplicate-suspect,clear,low,0,Summit Cloud Services,7371,698,PO-4388
+approve-ready,clear,low,0,Northwind Supplies,7593,3740,PO-4727
+missing-po,ambiguous,medium,0,Summit Cloud Services,7594,1983,
+approve-ready,ambiguous,low,0,Blue Peak Logistics,7595,3340,PO-4898
+duplicate-suspect,clear,medium,1,Prairie Paper Goods,7161,1941,PO-4401
+duplicate-suspect,clear,medium,1,Prairie Paper Goods,7316,653,PO-4383
+approve-ready,clear,medium,1,Harbor Office Co,7598,1579,PO-4499
+approve-ready,clear,low,0,Northwind Supplies,7599,150,PO-4353
+approve-ready,ambiguous,medium,0,Northwind Supplies,7600,1628,PO-4005
+approve-ready,clear,low,0,Harbor Office Co,7601,2003,PO-4359
+approve-ready,ambiguous,high,0,Summit Cloud Services,7602,356,PO-4425
+missing-po,clear,low,0,Summit Cloud Services,7603,2548,
+approve-ready,clear,medium,1,Prairie Paper Goods,7604,149,PO-4812
+approve-ready,clear,high,1,Northwind Supplies,7605,2091,PO-4550
+missing-po,clear,low,0,Blue Peak Logistics,7606,4324,
+missing-po,clear,medium,1,Prairie Paper Goods,7607,2474,
+duplicate-suspect,ambiguous,medium,0,Northwind Supplies,7593,3740,PO-4502
+approve-ready,clear,medium,0,Northwind Supplies,7609,1670,PO-4356
+approve-ready,clear,high,0,Prairie Paper Goods,7610,3053,PO-4722
+approve-ready,clear,low,0,Summit Cloud Services,7611,2470,PO-4454
+over-threshold,clear,medium,0,Harbor Office Co,7612,7908,PO-4860
+missing-po,ambiguous,low,0,Northwind Supplies,7613,3708,
+approve-ready,ambiguous,low,0,Harbor Office Co,7614,2060,PO-4151
+over-threshold,clear,medium,0,Blue Peak Logistics,7615,8238,PO-4281
+approve-ready,ambiguous,low,0,Harbor Office Co,7616,196,PO-4003
+approve-ready,clear,low,0,Northwind Supplies,7617,2171,PO-4765
+approve-ready,clear,medium,0,Prairie Paper Goods,7618,2037,PO-4391
+over-threshold,clear,medium,1,Summit Cloud Services,7619,6027,PO-4898
+missing-po,clear,high,0,Blue Peak Logistics,7620,2774,
+duplicate-suspect,ambiguous,high,1,Summit Cloud Services,7440,3414,PO-4762
+approve-ready,ambiguous,low,0,Northwind Supplies,7622,644,PO-4242
+over-threshold,clear,medium,1,Harbor Office Co,7623,8800,PO-4215
+missing-po,ambiguous,medium,0,Blue Peak Logistics,7624,1417,
+approve-ready,clear,low,0,Harbor Office Co,7625,3670,PO-4310
+missing-po,clear,high,1,Northwind Supplies,7626,3370,
+missing-po,clear,low,0,Prairie Paper Goods,7627,970,
+missing-po,ambiguous,medium,0,Prairie Paper Goods,7628,870,
+duplicate-suspect,clear,low,0,Prairie Paper Goods,7431,743,PO-4050
+missing-po,clear,low,0,Northwind Supplies,7630,1026,
+approve-ready,ambiguous,high,1,Blue Peak Logistics,7631,1040,PO-4285
+duplicate-suspect,ambiguous,high,1,Harbor Office Co,7295,2140,PO-4579
+over-threshold,clear,high,1,Harbor Office Co,7633,8743,PO-4233
+approve-ready,clear,medium,1,Summit Cloud Services,7634,2172,PO-4657
+duplicate-suspect,ambiguous,medium,0,Blue Peak Logistics,7370,240,PO-4146
+missing-po,clear,low,0,Prairie Paper Goods,7636,1012,
+duplicate-suspect,ambiguous,low,0,Northwind Supplies,7023,2892,PO-4070
+missing-po,clear,low,0,Prairie Paper Goods,7638,1516,
+duplicate-suspect,clear,medium,0,Harbor Office Co,7188,3329,PO-4489
+over-threshold,ambiguous,low,0,Blue Peak Logistics,7640,8831,PO-4681
+missing-po,clear,low,0,Blue Peak Logistics,7641,2163,
+approve-ready,clear,medium,0,Northwind Supplies,7642,1917,PO-4455
+approve-ready,clear,medium,0,Northwind Supplies,7643,2108,PO-4603
+missing-po,clear,low,0,Prairie Paper Goods,7644,4295,
+over-threshold,clear,high,1,Northwind Supplies,7645,7839,PO-4432
+duplicate-suspect,ambiguous,medium,0,Northwind Supplies,7072,3550,PO-4440
+duplicate-suspect,clear,low,0,Northwind Supplies,7072,3550,PO-4570
+approve-ready,clear,low,0,Summit Cloud Services,7648,1273,PO-4288
+duplicate-suspect,clear,high,1,Blue Peak Logistics,7149,523,PO-4704
+approve-ready,clear,low,0,Blue Peak Logistics,7650,1926,PO-4630
+approve-ready,clear,high,1,Harbor Office Co,7651,854,PO-4840
+approve-ready,clear,medium,1,Prairie Paper Goods,7652,384,PO-4765
+missing-po,clear,high,1,Prairie Paper Goods,7653,2176,
+missing-po,ambiguous,low,0,Harbor Office Co,7654,2283,
+approve-ready,clear,high,1,Blue Peak Logistics,7655,3620,PO-4784
+duplicate-suspect,clear,low,0,Prairie Paper Goods,7289,2722,PO-4478
+approve-ready,clear,low,0,Northwind Supplies,7657,1474,PO-4634
+approve-ready,clear,high,1,Northwind Supplies,7658,1681,PO-4529
+approve-ready,ambiguous,medium,0,Northwind Supplies,7659,3027,PO-4288
+missing-po,clear,high,0,Harbor Office Co,7660,730,
+over-threshold,clear,high,1,Blue Peak Logistics,7661,6508,PO-4432
+duplicate-suspect,clear,low,0,Prairie Paper Goods,7604,149,PO-4316
+missing-po,clear,low,0,Blue Peak Logistics,7663,876,
+approve-ready,clear,medium,0,Prairie Paper Goods,7664,1773,PO-4318
+missing-po,ambiguous,low,0,Blue Peak Logistics,7665,2031,
+missing-po,clear,low,0,Summit Cloud Services,7666,1096,
+duplicate-suspect,clear,low,0,Harbor Office Co,7568,3057,PO-4433
+approve-ready,clear,low,0,Prairie Paper Goods,7668,2400,PO-4457
+approve-ready,clear,low,0,Summit Cloud Services,7669,3469,PO-4070
+approve-ready,clear,high,0,Northwind Supplies,7670,3205,PO-4499
+duplicate-suspect,ambiguous,low,0,Harbor Office Co,7363,619,PO-4448
+over-threshold,ambiguous,medium,0,Harbor Office Co,7672,7311,PO-4694
+approve-ready,ambiguous,medium,0,Summit Cloud Services,7673,3840,PO-4064
+approve-ready,clear,high,1,Summit Cloud Services,7674,1627,PO-4020
+duplicate-suspect,clear,medium,0,Harbor Office Co,7338,1790,PO-4159
+approve-ready,clear,medium,0,Blue Peak Logistics,7676,896,PO-4304
+approve-ready,clear,low,0,Prairie Paper Goods,7677,969,PO-4847
+approve-ready,clear,high,1,Prairie Paper Goods,7678,1940,PO-4433
+over-threshold,clear,low,0,Blue Peak Logistics,7679,8694,PO-4434
+duplicate-suspect,clear,low,0,Prairie Paper Goods,7103,2759,PO-4156
+approve-ready,ambiguous,medium,0,Blue Peak Logistics,7681,1215,PO-4638
+missing-po,clear,low,0,Harbor Office Co,7682,2957,
+duplicate-suspect,clear,low,0,Prairie Paper Goods,7344,543,PO-4009
+approve-ready,clear,low,0,Prairie Paper Goods,7684,2360,PO-4668
+over-threshold,ambiguous,low,0,Summit Cloud Services,7685,7421,PO-4032
+approve-ready,ambiguous,high,0,Summit Cloud Services,7686,3624,PO-4708
+approve-ready,clear,low,0,Northwind Supplies,7687,3972,PO-4898
+missing-po,ambiguous,medium,0,Summit Cloud Services,7688,1849,
+over-threshold,clear,high,0,Blue Peak Logistics,7689,9061,PO-4480
+approve-ready,clear,high,0,Blue Peak Logistics,7690,3882,PO-4283
+approve-ready,clear,low,0,Blue Peak Logistics,7691,1302,PO-4156
+missing-po,clear,medium,1,Prairie Paper Goods,7692,4316,
+approve-ready,clear,low,0,Harbor Office Co,7693,3236,PO-4602
+approve-ready,ambiguous,low,0,Blue Peak Logistics,7694,1415,PO-4529
+missing-po,clear,low,0,Blue Peak Logistics,7695,3607,
+approve-ready,clear,low,0,Northwind Supplies,7696,3002,PO-4385
+over-threshold,ambiguous,low,0,Blue Peak Logistics,7697,8064,PO-4887
+approve-ready,clear,low,0,Prairie Paper Goods,7698,3415,PO-4701
+duplicate-suspect,ambiguous,medium,0,Harbor Office Co,7651,854,PO-4377
+approve-ready,ambiguous,medium,0,Summit Cloud Services,7700,2103,PO-4885
+missing-po,clear,high,0,Prairie Paper Goods,7701,3258,
+approve-ready,clear,high,0,Summit Cloud Services,7702,3379,PO-4592
+missing-po,clear,high,1,Harbor Office Co,7703,3690,
+approve-ready,clear,medium,0,Northwind Supplies,7704,2258,PO-4339
+approve-ready,ambiguous,low,0,Blue Peak Logistics,7705,2361,PO-4127
+approve-ready,clear,low,0,Summit Cloud Services,7706,2562,PO-4490
+duplicate-suspect,ambiguous,low,0,Harbor Office Co,7127,969,PO-4077
+missing-po,ambiguous,high,0,Blue Peak Logistics,7708,3163,
+approve-ready,clear,medium,1,Summit Cloud Services,7709,3830,PO-4112
+duplicate-suspect,ambiguous,low,0,Harbor Office Co,7579,1826,PO-4463
+approve-ready,clear,medium,1,Summit Cloud Services,7711,1967,PO-4498
+missing-po,clear,high,1,Northwind Supplies,7712,1239,
+missing-po,ambiguous,low,0,Prairie Paper Goods,7713,1124,
+approve-ready,clear,medium,0,Summit Cloud Services,7714,3492,PO-4319
+approve-ready,ambiguous,low,0,Summit Cloud Services,7715,2376,PO-4608
+approve-ready,clear,medium,1,Harbor Office Co,7716,3330,PO-4465
+missing-po,clear,low,0,Summit Cloud Services,7717,4115,
+over-threshold,clear,medium,0,Prairie Paper Goods,7718,8689,PO-4523
+duplicate-suspect,clear,low,0,Northwind Supplies,7386,2826,PO-4402
+approve-ready,clear,low,0,Summit Cloud Services,7720,3010,PO-4265
+approve-ready,clear,low,0,Harbor Office Co,7721,104,PO-4225
+over-threshold,clear,high,0,Summit Cloud Services,7722,6254,PO-4192
+duplicate-suspect,clear,high,1,Harbor Office Co,7601,2003,PO-4619
+missing-po,ambiguous,medium,0,Blue Peak Logistics,7724,558,
+approve-ready,ambiguous,low,0,Blue Peak Logistics,7725,2695,PO-4285
+over-threshold,clear,low,0,Northwind Supplies,7726,6972,PO-4732
+approve-ready,clear,low,0,Northwind Supplies,7727,1629,PO-4762
+missing-po,clear,high,0,Blue Peak Logistics,7728,394,
+approve-ready,clear,medium,1,Summit Cloud Services,7729,367,PO-4894
+approve-ready,ambiguous,high,0,Blue Peak Logistics,7730,1450,PO-4217
+duplicate-suspect,clear,high,1,Northwind Supplies,7072,3550,PO-4690
+approve-ready,clear,medium,1,Prairie Paper Goods,7732,3460,PO-4020
+approve-ready,clear,high,1,Northwind Supplies,7733,2953,PO-4831
+missing-po,clear,medium,0,Harbor Office Co,7734,2506,
+duplicate-suspect,clear,low,0,Harbor Office Co,7548,1879,PO-4167
+approve-ready,clear,low,0,Blue Peak Logistics,7736,447,PO-4663
+over-threshold,clear,medium,0,Blue Peak Logistics,7737,8916,PO-4349
+approve-ready,ambiguous,low,0,Blue Peak Logistics,7738,317,PO-4419
+over-threshold,ambiguous,high,1,Harbor Office Co,7739,7124,PO-4447
+over-threshold,clear,medium,0,Summit Cloud Services,7740,6115,PO-4044
+missing-po,clear,medium,1,Blue Peak Logistics,7741,902,
+missing-po,clear,low,0,Harbor Office Co,7742,2808,
+over-threshold,clear,medium,1,Summit Cloud Services,7743,9052,PO-4401
+approve-ready,clear,low,0,Summit Cloud Services,7744,2679,PO-4723
+approve-ready,clear,low,0,Prairie Paper Goods,7745,3164,PO-4676
+approve-ready,clear,low,0,Blue Peak Logistics,7746,1157,PO-4076
+over-threshold,clear,medium,1,Summit Cloud Services,7747,8747,PO-4602
+duplicate-suspect,clear,high,0,Summit Cloud Services,7508,3208,PO-4025
+duplicate-suspect,ambiguous,medium,0,Harbor Office Co,7579,1826,PO-4206
+duplicate-suspect,clear,low,0,Blue Peak Logistics,7026,2464,PO-4573
+approve-ready,clear,low,0,Summit Cloud Services,7751,2545,PO-4544
+missing-po,clear,medium,1,Prairie Paper Goods,7752,3846,
+approve-ready,ambiguous,high,1,Prairie Paper Goods,7753,775,PO-4257
+approve-ready,clear,high,0,Northwind Supplies,7754,588,PO-4850
+over-threshold,ambiguous,medium,0,Harbor Office Co,7755,6436,PO-4809
+approve-ready,clear,high,1,Harbor Office Co,7756,3385,PO-4110
+approve-ready,clear,high,0,Harbor Office Co,7757,480,PO-4707
+approve-ready,clear,medium,0,Northwind Supplies,7758,242,PO-4135
+over-threshold,clear,high,0,Summit Cloud Services,7759,8922,PO-4455
+duplicate-suspect,clear,low,0,Summit Cloud Services,7173,1753,PO-4424
+duplicate-suspect,clear,low,0,Harbor Office Co,7756,3385,PO-4576
+approve-ready,clear,medium,1,Northwind Supplies,7762,883,PO-4001
+duplicate-suspect,clear,high,0,Blue Peak Logistics,7730,1450,PO-4409
+missing-po,clear,medium,1,Prairie Paper Goods,7764,3405,
+approve-ready,clear,low,0,Prairie Paper Goods,7765,2176,PO-4365
+approve-ready,clear,low,0,Northwind Supplies,7766,984,PO-4155
+approve-ready,clear,low,0,Summit Cloud Services,7767,3584,PO-4144
+approve-ready,ambiguous,high,0,Northwind Supplies,7768,243,PO-4694
+approve-ready,clear,high,1,Summit Cloud Services,7769,1364,PO-4192
+approve-ready,clear,high,1,Northwind Supplies,7770,843,PO-4264
+duplicate-suspect,clear,low,0,Harbor Office Co,7614,2060,PO-4001
+approve-ready,clear,high,0,Prairie Paper Goods,7772,3906,PO-4144
+over-threshold,clear,high,0,Summit Cloud Services,7773,6704,PO-4114
+approve-ready,ambiguous,medium,0,Northwind Supplies,7774,2960,PO-4311
+missing-po,clear,medium,1,Blue Peak Logistics,7775,440,
+over-threshold,clear,high,0,Northwind Supplies,7776,9188,PO-4690
+duplicate-suspect,ambiguous,low,0,Prairie Paper Goods,7677,969,PO-4193
+approve-ready,clear,medium,1,Harbor Office Co,7778,207,PO-4399
+duplicate-suspect,clear,medium,0,Harbor Office Co,7296,444,PO-4844
+approve-ready,clear,high,1,Harbor Office Co,7780,3068,PO-4028
+approve-ready,clear,low,0,Northwind Supplies,7781,3678,PO-4484
+duplicate-suspect,ambiguous,medium,0,Prairie Paper Goods,7457,1770,PO-4501
+approve-ready,clear,medium,1,Prairie Paper Goods,7783,3338,PO-4594
+approve-ready,clear,low,0,Harbor Office Co,7784,3601,PO-4077
+over-threshold,ambiguous,high,0,Blue Peak Logistics,7785,6395,PO-4165
+missing-po,clear,low,0,Blue Peak Logistics,7786,3152,
+missing-po,clear,high,0,Blue Peak Logistics,7787,2823,
+missing-po,ambiguous,high,0,Prairie Paper Goods,7788,156,
+over-threshold,clear,high,1,Northwind Supplies,7789,7782,PO-4804
+approve-ready,clear,low,0,Harbor Office Co,7790,2396,PO-4646
+missing-po,clear,low,0,Harbor Office Co,7791,2183,
+duplicate-suspect,clear,medium,1,Prairie Paper Goods,7092,3457,PO-4211
+approve-ready,clear,medium,0,Summit Cloud Services,7793,226,PO-4724
+duplicate-suspect,clear,medium,0,Northwind Supplies,7482,2552,PO-4257
+over-threshold,clear,medium,0,Blue Peak Logistics,7795,7705,PO-4685
+approve-ready,ambiguous,low,0,Prairie Paper Goods,7796,887,PO-4413
+duplicate-suspect,clear,medium,0,Prairie Paper Goods,7652,384,PO-4808
+duplicate-suspect,clear,high,1,Blue Peak Logistics,7034,2478,PO-4568
+approve-ready,clear,low,0,Prairie Paper Goods,7799,623,PO-4016
+approve-ready,clear,low,0,Harbor Office Co,7800,3249,PO-4150
+over-threshold,ambiguous,medium,0,Harbor Office Co,7801,8822,PO-4802
+approve-ready,clear,high,1,Blue Peak Logistics,7802,632,PO-4614
+duplicate-suspect,clear,high,0,Northwind Supplies,7642,1917,PO-4742
+over-threshold,clear,high,1,Blue Peak Logistics,7804,7813,PO-4783
+over-threshold,clear,high,1,Prairie Paper Goods,7805,8044,PO-4370
+over-threshold,clear,high,1,Prairie Paper Goods,7806,6455,PO-4571
+approve-ready,clear,high,1,Prairie Paper Goods,7807,3605,PO-4411
+duplicate-suspect,clear,low,0,Harbor Office Co,7539,3108,PO-4366
+missing-po,clear,low,0,Summit Cloud Services,7809,338,
+approve-ready,clear,medium,0,Summit Cloud Services,7810,1659,PO-4785
+approve-ready,ambiguous,low,0,Northwind Supplies,7811,524,PO-4446
+approve-ready,clear,medium,0,Summit Cloud Services,7812,3635,PO-4494
+approve-ready,clear,high,0,Summit Cloud Services,7813,1970,PO-4220
+over-threshold,clear,low,0,Prairie Paper Goods,7814,8662,PO-4134
+duplicate-suspect,clear,high,0,Harbor Office Co,7235,1703,PO-4163
+over-threshold,clear,medium,0,Harbor Office Co,7816,8361,PO-4207
+approve-ready,clear,medium,1,Blue Peak Logistics,7817,3323,PO-4721
+missing-po,clear,low,0,Harbor Office Co,7818,3593,
+approve-ready,clear,medium,0,Harbor Office Co,7819,2625,PO-4369
+missing-po,clear,low,0,Northwind Supplies,7820,602,
+approve-ready,clear,medium,1,Prairie Paper Goods,7821,1669,PO-4484
+over-threshold,clear,medium,1,Harbor Office Co,7822,6705,PO-4412
+approve-ready,clear,medium,0,Blue Peak Logistics,7823,2038,PO-4710
+missing-po,clear,low,0,Harbor Office Co,7824,295,
+approve-ready,clear,low,0,Summit Cloud Services,7825,3409,PO-4112
+approve-ready,clear,high,1,Prairie Paper Goods,7826,779,PO-4074
+over-threshold,clear,low,0,Prairie Paper Goods,7827,8065,PO-4704
+approve-ready,clear,high,0,Northwind Supplies,7828,2081,PO-4486
+duplicate-suspect,clear,high,1,Summit Cloud Services,7460,2464,PO-4132
+missing-po,ambiguous,medium,0,Summit Cloud Services,7830,1516,
+duplicate-suspect,clear,low,0,Summit Cloud Services,7203,1388,PO-4473
+approve-ready,clear,low,0,Blue Peak Logistics,7832,1873,PO-4357
+missing-po,clear,medium,0,Northwind Supplies,7833,3726,
+approve-ready,ambiguous,medium,0,Harbor Office Co,7834,3346,PO-4327
+over-threshold,ambiguous,high,1,Blue Peak Logistics,7835,6875,PO-4786
+approve-ready,ambiguous,medium,0,Blue Peak Logistics,7836,3954,PO-4797
+over-threshold,ambiguous,low,0,Blue Peak Logistics,7837,9271,PO-4736
+approve-ready,ambiguous,low,0,Prairie Paper Goods,7838,3625,PO-4719
+over-threshold,clear,medium,1,Prairie Paper Goods,7839,8586,PO-4362
+approve-ready,clear,high,1,Summit Cloud Services,7840,1805,PO-4338
+approve-ready,clear,medium,1,Blue Peak Logistics,7841,3624,PO-4263
+over-threshold,clear,medium,1,Northwind Supplies,7842,8817,PO-4817
+approve-ready,clear,low,0,Prairie Paper Goods,7843,551,PO-4543
+duplicate-suspect,clear,medium,1,Blue Peak Logistics,7738,317,PO-4251
+approve-ready,ambiguous,low,0,Prairie Paper Goods,7845,1256,PO-4604
+approve-ready,clear,medium,1,Northwind Supplies,7846,2936,PO-4600
+approve-ready,ambiguous,low,0,Northwind Supplies,7847,2308,PO-4087
+duplicate-suspect,clear,low,0,Blue Peak Logistics,7299,1316,PO-4446
+duplicate-suspect,ambiguous,medium,0,Blue Peak Logistics,7841,3624,PO-4558
+missing-po,clear,medium,0,Prairie Paper Goods,7850,331,
+duplicate-suspect,ambiguous,low,0,Prairie Paper Goods,7422,1741,PO-4527
+missing-po,clear,high,1,Northwind Supplies,7852,3664,
+duplicate-suspect,clear,low,0,Summit Cloud Services,7400,985,PO-4365
+approve-ready,ambiguous,low,0,Harbor Office Co,7854,2695,PO-4198
+approve-ready,clear,high,1,Prairie Paper Goods,7855,568,PO-4317
+approve-ready,clear,low,0,Prairie Paper Goods,7856,786,PO-4631
+approve-ready,clear,high,1,Blue Peak Logistics,7857,2775,PO-4809
+missing-po,clear,medium,0,Northwind Supplies,7858,418,
+approve-ready,clear,low,0,Harbor Office Co,7859,1600,PO-4265
+over-threshold,clear,low,0,Harbor Office Co,7860,6033,PO-4676
+approve-ready,clear,low,0,Blue Peak Logistics,7861,358,PO-4299
+approve-ready,clear,low,0,Harbor Office Co,7862,2526,PO-4404
+missing-po,clear,low,0,Harbor Office Co,7863,2310,
+over-threshold,clear,medium,0,Summit Cloud Services,7864,7963,PO-4303
+duplicate-suspect,clear,medium,0,Northwind Supplies,7139,3256,PO-4532
+missing-po,clear,low,0,Northwind Supplies,7866,3457,
+over-threshold,clear,low,0,Summit Cloud Services,7867,7245,PO-4685
+duplicate-suspect,clear,high,1,Summit Cloud Services,7405,2902,PO-4687
+approve-ready,ambiguous,medium,0,Summit Cloud Services,7869,2580,PO-4257
+approve-ready,clear,medium,0,Prairie Paper Goods,7870,3849,PO-4758
+missing-po,clear,low,0,Blue Peak Logistics,7871,2313,
+approve-ready,clear,medium,1,Northwind Supplies,7872,3753,PO-4674
+approve-ready,ambiguous,low,0,Prairie Paper Goods,7873,328,PO-4143
+missing-po,clear,medium,1,Harbor Office Co,7874,4498,
+over-threshold,clear,low,0,Northwind Supplies,7875,6382,PO-4326
+over-threshold,clear,medium,1,Blue Peak Logistics,7876,8130,PO-4101
+over-threshold,clear,low,0,Prairie Paper Goods,7877,7549,PO-4577
+approve-ready,ambiguous,high,1,Northwind Supplies,7878,2846,PO-4859
+approve-ready,clear,low,0,Summit Cloud Services,7879,2067,PO-4353
+over-threshold,clear,medium,1,Harbor Office Co,7880,7180,PO-4846
+approve-ready,clear,high,0,Northwind Supplies,7881,3190,PO-4435
+duplicate-suspect,clear,low,0,Northwind Supplies,7020,3095,PO-4618
+approve-ready,clear,medium,0,Harbor Office Co,7883,3554,PO-4779
+approve-ready,ambiguous,medium,0,Summit Cloud Services,7884,532,PO-4086
+duplicate-suspect,clear,high,1,Prairie Paper Goods,7843,551,PO-4594
+over-threshold,clear,medium,0,Blue Peak Logistics,7886,6520,PO-4876
+missing-po,clear,high,1,Harbor Office Co,7887,3309,
+missing-po,clear,medium,0,Summit Cloud Services,7888,1843,
+approve-ready,clear,low,0,Harbor Office Co,7889,302,PO-4611
+missing-po,clear,medium,1,Northwind Supplies,7890,702,
+duplicate-suspect,ambiguous,low,0,Northwind Supplies,7200,2819,PO-4266
+approve-ready,ambiguous,medium,0,Harbor Office Co,7892,3573,PO-4267
+missing-po,clear,low,0,Prairie Paper Goods,7893,1361,
+over-threshold,ambiguous,high,1,Summit Cloud Services,7894,6556,PO-4575
+approve-ready,clear,medium,0,Prairie Paper Goods,7895,2077,PO-4272
+approve-ready,clear,low,0,Prairie Paper Goods,7896,269,PO-4847
+approve-ready,clear,low,0,Summit Cloud Services,7897,159,PO-4583
+duplicate-suspect,clear,high,1,Blue Peak Logistics,7244,1083,PO-4729
+approve-ready,ambiguous,low,0,Blue Peak Logistics,7899,3002,PO-4101
+duplicate-suspect,clear,medium,0,Prairie Paper Goods,7389,1987,PO-4445
+missing-po,clear,medium,1,Northwind Supplies,7901,829,
+approve-ready,ambiguous,medium,0,Northwind Supplies,7902,139,PO-4819
+over-threshold,clear,high,0,Northwind Supplies,7903,7130,PO-4705
+approve-ready,clear,low,0,Harbor Office Co,7904,3265,PO-4044
+approve-ready,clear,medium,1,Blue Peak Logistics,7905,3404,PO-4111
+over-threshold,clear,high,0,Harbor Office Co,7906,7840,PO-4895
+approve-ready,ambiguous,medium,0,Northwind Supplies,7907,1568,PO-4273
+missing-po,clear,medium,1,Blue Peak Logistics,7908,2395,
+approve-ready,ambiguous,low,0,Northwind Supplies,7909,1854,PO-4713
+over-threshold,clear,medium,1,Harbor Office Co,7910,6280,PO-4781
+approve-ready,clear,low,0,Harbor Office Co,7911,1868,PO-4267
+missing-po,ambiguous,low,0,Harbor Office Co,7912,4425,
+approve-ready,clear,high,0,Summit Cloud Services,7913,3930,PO-4734
+duplicate-suspect,clear,low,0,Summit Cloud Services,7793,226,PO-4173
+missing-po,clear,medium,1,Blue Peak Logistics,7915,1219,
+over-threshold,clear,high,0,Northwind Supplies,7916,6863,PO-4474
+duplicate-suspect,clear,low,0,Blue Peak Logistics,7595,3340,PO-4431
+approve-ready,ambiguous,medium,0,Summit Cloud Services,7918,870,PO-4021
+duplicate-suspect,clear,medium,1,Blue Peak Logistics,7178,307,PO-4303
+approve-ready,clear,medium,0,Prairie Paper Goods,7920,3483,PO-4288
+approve-ready,clear,high,0,Prairie Paper Goods,7921,1263,PO-4178
+duplicate-suspect,clear,medium,0,Northwind Supplies,7643,2108,PO-4139
+duplicate-suspect,clear,medium,1,Harbor Office Co,7579,1826,PO-4877
+approve-ready,clear,medium,0,Northwind Supplies,7924,3584,PO-4295
+approve-ready,clear,medium,1,Northwind Supplies,7925,3773,PO-4437
+approve-ready,clear,low,0,Northwind Supplies,7926,3282,PO-4184
+approve-ready,ambiguous,low,0,Summit Cloud Services,7927,2727,PO-4769
+approve-ready,clear,low,0,Blue Peak Logistics,7928,1854,PO-4262
+approve-ready,clear,medium,0,Prairie Paper Goods,7929,884,PO-4410
+over-threshold,clear,low,0,Prairie Paper Goods,7930,8477,PO-4048
+over-threshold,clear,low,0,Prairie Paper Goods,7931,7046,PO-4719
+approve-ready,ambiguous,medium,0,Prairie Paper Goods,7932,1537,PO-4103
+missing-po,clear,low,0,Prairie Paper Goods,7933,640,
+approve-ready,clear,low,0,Prairie Paper Goods,7934,3138,PO-4248
+missing-po,clear,medium,1,Prairie Paper Goods,7935,501,
+approve-ready,clear,high,0,Harbor Office Co,7936,3024,PO-4137
+approve-ready,clear,high,0,Blue Peak Logistics,7937,2318,PO-4390
+duplicate-suspect,clear,medium,0,Summit Cloud Services,7884,532,PO-4311
+approve-ready,clear,high,1,Prairie Paper Goods,7939,334,PO-4359
+duplicate-suspect,ambiguous,low,0,Summit Cloud Services,7812,3635,PO-4354
+approve-ready,clear,medium,0,Summit Cloud Services,7941,772,PO-4201
+missing-po,clear,high,1,Summit Cloud Services,7942,773,
+duplicate-suspect,ambiguous,medium,0,Blue Peak Logistics,7650,1926,PO-4075
+approve-ready,clear,medium,0,Harbor Office Co,7944,199,PO-4637
+approve-ready,clear,medium,0,Prairie Paper Goods,7945,3200,PO-4370
+approve-ready,clear,low,0,Harbor Office Co,7946,203,PO-4165
+approve-ready,clear,low,0,Blue Peak Logistics,7947,3904,PO-4584
+approve-ready,clear,medium,0,Harbor Office Co,7948,2256,PO-4126
+over-threshold,clear,medium,0,Prairie Paper Goods,7949,6490,PO-4596
+missing-po,ambiguous,low,0,Blue Peak Logistics,7950,282,
+missing-po,clear,high,1,Harbor Office Co,7951,2270,
+approve-ready,clear,medium,0,Blue Peak Logistics,7952,1710,PO-4378
+duplicate-suspect,clear,high,1,Summit Cloud Services,7497,3950,PO-4878
+over-threshold,clear,high,1,Harbor Office Co,7954,7416,PO-4784
+missing-po,clear,medium,0,Blue Peak Logistics,7955,2641,
+over-threshold,clear,medium,0,Harbor Office Co,7956,6158,PO-4424
+approve-ready,clear,medium,0,Blue Peak Logistics,7957,735,PO-4585
+approve-ready,clear,high,0,Harbor Office Co,7958,3482,PO-4660
+over-threshold,clear,medium,0,Harbor Office Co,7959,6228,PO-4817
+missing-po,clear,low,0,Northwind Supplies,7960,1954,
+over-threshold,clear,low,0,Blue Peak Logistics,7961,7262,PO-4498
+over-threshold,clear,medium,0,Summit Cloud Services,7962,8821,PO-4400
+approve-ready,clear,low,0,Northwind Supplies,7963,1740,PO-4557
+approve-ready,clear,low,0,Harbor Office Co,7964,1157,PO-4474
+missing-po,ambiguous,high,0,Northwind Supplies,7965,1097,
+approve-ready,clear,low,0,Harbor Office Co,7966,945,PO-4793
+missing-po,ambiguous,medium,0,Summit Cloud Services,7967,3686,
+duplicate-suspect,clear,medium,1,Summit Cloud Services,7265,1629,PO-4425
+approve-ready,clear,medium,0,Northwind Supplies,7969,3361,PO-4535
+approve-ready,clear,medium,0,Summit Cloud Services,7970,2339,PO-4391
+approve-ready,clear,high,1,Prairie Paper Goods,7971,1679,PO-4100
+approve-ready,clear,medium,0,Northwind Supplies,7972,2060,PO-4538
+approve-ready,ambiguous,low,0,Blue Peak Logistics,7973,1239,PO-4764
+missing-po,clear,medium,0,Harbor Office Co,7974,2851,
+over-threshold,clear,low,0,Blue Peak Logistics,7975,7348,PO-4748
+duplicate-suspect,clear,medium,0,Prairie Paper Goods,7939,334,PO-4795
+over-threshold,clear,medium,0,Summit Cloud Services,7977,7771,PO-4713
+approve-ready,clear,medium,1,Northwind Supplies,7978,2675,PO-4447
+approve-ready,ambiguous,high,0,Northwind Supplies,7979,3786,PO-4876
+approve-ready,clear,medium,0,Prairie Paper Goods,7980,2015,PO-4893
+missing-po,clear,medium,1,Northwind Supplies,7981,667,
+over-threshold,clear,high,0,Northwind Supplies,7982,8458,PO-4870
+over-threshold,clear,low,0,Northwind Supplies,7983,6385,PO-4377
+approve-ready,clear,high,0,Blue Peak Logistics,7984,1959,PO-4603
+duplicate-suspect,clear,medium,1,Northwind Supplies,7978,2675,PO-4815
+approve-ready,clear,medium,0,Prairie Paper Goods,7986,1050,PO-4525
+approve-ready,clear,low,0,Harbor Office Co,7987,1265,PO-4195
+approve-ready,clear,low,0,Summit Cloud Services,7988,3305,PO-4392
+approve-ready,clear,low,0,Northwind Supplies,7989,1001,PO-4448
+missing-po,ambiguous,low,0,Northwind Supplies,7990,1880,
+over-threshold,clear,high,1,Northwind Supplies,7991,9122,PO-4213
+approve-ready,clear,medium,1,Prairie Paper Goods,7992,565,PO-4468
+approve-ready,clear,low,0,Blue Peak Logistics,7993,2460,PO-4055
+duplicate-suspect,clear,medium,1,Northwind Supplies,7306,3062,PO-4893
+approve-ready,ambiguous,medium,0,Prairie Paper Goods,7995,1009,PO-4494
+missing-po,clear,medium,0,Northwind Supplies,7996,924,
+approve-ready,clear,high,0,Northwind Supplies,7997,3348,PO-4611
+missing-po,clear,medium,0,Blue Peak Logistics,7998,113,
+duplicate-suspect,ambiguous,low,0,Blue Peak Logistics,7086,1104,PO-4818

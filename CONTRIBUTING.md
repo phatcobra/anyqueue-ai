@@ -34,10 +34,13 @@ For changes to the evaluation, run the following in a disposable checkout. The g
 ```sh
 python -m anyqueue.generate
 python -m anyqueue.evaluate
+python -m anyqueue.challenge
 python -m anyqueue.dashboard
 ```
 
 Open [the dashboard](dashboard/index.html) on a narrow screen and a desktop. Compare category accuracy, second-pass frequency and review counts with the saved results. Explain changes in the totals. Timing varies by machine. Label cost and time savings as estimates and disclose overlap between the synthetic examples and the rules.
+
+Keep [handwritten cases](examples/unfamiliar.jsonl) separate from the [template recipes](anyqueue/scenarios/). Give each case a unique ID, a fictional item and a separate expected category and flag list. Review [the case report](eval/challenge-results.json) for errors that bypassed human review. When adding cases, update the counts in the README and the challenge test. Describe why the expected labels follow from the facts. Publishing a new example makes it a development case.
 
 ## Pull requests
 

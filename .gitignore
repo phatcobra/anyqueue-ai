@@ -1,4 +1,5 @@
 .venv/
+node_modules/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -24,3 +25,39 @@ credentials.json
 secrets.*
 private/
 .DS_Store
+
+# Keep user uploads, input dumps and exported results out of version control.
+raw/
+uploads/
+exports/
+local-data/
+*.jsonl
+*.ndjson
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.sqlite*
+*.db
+*.log
+*.zip
+*.json
+*.eml
+*.pdf
+
+# Explicitly reviewed project files and synthetic examples only.
+!/anyqueue/scenarios/support.csv
+!/anyqueue/scenarios/applications.csv
+!/anyqueue/scenarios/invoices.csv
+!/packs/support/pack.json
+!/packs/applications/pack.json
+!/packs/invoices/pack.json
+!/data/support/items.jsonl
+!/data/support/items.csv
+!/data/applications/items.jsonl
+!/data/applications/items.csv
+!/data/invoices/items.jsonl
+!/data/invoices/items.csv
+!/examples/unfamiliar.jsonl
+!/eval/results.json
+!/eval/challenge-results.json

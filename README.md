@@ -4,18 +4,28 @@
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-286292)](pyproject.toml)
 [![Live demo](https://img.shields.io/badge/Live_demo-routing_report-067763)](https://phatcobra.github.io/anyqueue-ai/)
 
-**Which items can a team route automatically, and which need a person?** AnyQueue applies the same Python engine to support tickets, job applications and invoices. A JSON file supplies the vocabulary, policy rules and next steps for each queue. Both classification passes use **fixed rules**. The demo runs offline without a model, API key or cloud account.
+**908 of 3,000 synthetic items went to human review.** AnyQueue uses two passes of fixed Python rules to sort support tickets, job applications and invoices. A policy flag sends an item to a person even when the category looks certain.
+
+The router matched every category on the generated fixtures. On [18 handwritten examples](examples/unfamiliar.jsonl), it matched **12 of 18** and routed **two mistakes automatically**. [See which cases failed](#unfamiliar-wording-and-conflicting-evidence).
 
 [Open the live demo](https://phatcobra.github.io/anyqueue-ai/) · [Inspect the metrics](eval/results.json) · [Trace a policy](packs/support/pack.json)
+
+Try both paths from the project root with Python 3.11 or later. No package installation, model, API key or cloud account is needed.
+
+```sh
+python -m anyqueue.cli --pack support
+python -m anyqueue.challenge
+```
+
+The first command routes 1,000 fictional tickets and writes `output/audit-support.json`. The second prints the misses for both modes and rebuilds [the separate case report](eval/challenge-results.json).
 
 ![AnyQueue dashboard showing the review queue and accuracy on synthetic data](docs/dashboard-preview.png)
 
 ## Quick start
 
-Use Python 3.11 or later. CI uses the version in [`.python-version`](.python-version). The demo needs only the standard library. From a checkout, run the commands below in the project root.
+CI uses the version in [`.python-version`](.python-version). To try another queue or disable the second pass, run either command below.
 
 ```sh
-python -m anyqueue.cli --pack support
 python -m anyqueue.cli --pack invoices --mode single
 python -m anyqueue.cli --pack applications
 ```
@@ -37,7 +47,7 @@ python -m anyqueue.cli --pack support --data sample.jsonl
 
 Both route to billing. Only `S-2` receives the `supervisor-refund-review` flag, because the policy applies **above** 100. The summary should show one automatic decision and one review. The [workflow tests](tests/test_workflows.py) check this example.
 
-The CLI accepts JSONL or CSV. Supply `id`, `text` and a `fields` object encoded as JSON. Invoices can include a `dedup_key` for duplicate detection within a batch. See [sample CSV](data/invoices/items.csv). Use invented records. Logs can include identifiers and extracted fields such as email addresses. Keep private data outside the checkout.
+The CLI accepts JSONL or CSV. Supply `id`, `text` and a `fields` object encoded as JSON. Invoices can include a `dedup_key` for duplicate detection within a batch. See [sample CSV](data/invoices/items.csv). Use invented records. Logs can include identifiers and extracted fields such as email addresses. Keep private data outside the checkout. The [ignore rules](.gitignore) help keep new data dumps out of Git, but they cannot protect edits to tracked files.
 
 ## How routing works
 
@@ -61,17 +71,36 @@ The generator shares terms and assumptions with the rules. These scores include 
 
 The report estimates time and cost from stated per-item prices and handling times in [the results file](eval/results.json). There were no paid calls or measured staff savings. Local latency varies between runs.
 
+### Unfamiliar wording and conflicting evidence
+
+The [challenge](anyqueue/challenge.py) runs the same six handwritten examples per queue through both modes. It keeps labels separate from inputs and rejects text that matches another case or a generated record after removing punctuation, spaces and case distinctions. Both modes process the same order, so the duplicate invoice arrives after its original.
+
+| Mode | Correct category | Correct policy flags | Sent to review | Wrong category, sent to review | Wrong category, automatic |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| First pass only | 7/18 | 18/18 | 14 | 9 | 2 |
+| Two passes | 12/18 | 18/18 | 12 | 4 | 2 |
+
+The second pass corrected five categories. Both modes missed the same two cases without asking for help.
+
+- **S3** mentions a password and email address to rule them out as causes. The engine counts those words as account evidence and misses a checkout failure.
+- **A3** lists the required skill as a future training goal. The first pass treats that phrase and the attached résumé as evidence of qualification. Its confidence stays above the threshold, so the second pass never checks the conflicting skill field.
+
+These examples were written with knowledge of the rules to expose failure modes. They are synthetic development cases, with no independent sampling or sealed holdout. The [case report](eval/challenge-results.json) scores category and exact policy flag sets, excluding priority and real-world consequences. A correct flag set can coexist with a wrong category.
+
 ### Reproduce the report
 
-The [live demo](https://phatcobra.github.io/anyqueue-ai/) displays aggregate results and accepts no uploads. For a local rebuild in a disposable checkout, run these commands. They replace the generated fixtures, evaluation JSON and dashboard respectively.
+The [live demo](https://phatcobra.github.io/anyqueue-ai/) displays aggregate results and accepts no uploads. For a local rebuild in a disposable checkout, run these commands. They replace the generated fixtures, both evaluation reports and the dashboard.
 
 ```sh
 python -m anyqueue.generate
 python -m anyqueue.evaluate
+python -m anyqueue.challenge
 python -m anyqueue.dashboard
 ```
 
-Open [`dashboard/index.html`](dashboard/index.html) in a browser. The HTML works offline. The CLI's `--data` argument only changes that run's audit. The report always uses the labeled datasets under `data/`.
+Open [`dashboard/index.html`](dashboard/index.html) in a browser. The HTML works offline and covers only the 3,000 generated examples. The CLI's `--data` argument only changes that run's audit.
+
+The [scenario tables](anyqueue/scenarios/) record the original fictional fixtures' template choices, wording variants, priority phrases and field values. The generator renders text and derives flags from those parameters without randomness or classifier output. Tests rebuild the CSV and JSONL files in a temporary directory and compare them with the checked-in versions after normalizing line endings. Shorter runs take a prefix of the published sequence. Beyond 1,000 items per queue, the generator reuses scenarios with fresh IDs. Repetition adds no new evidence.
 
 ## Development and testing
 
@@ -91,7 +120,7 @@ uv run --no-sync python proof/check_deployment.py
 
 The [SAM template](infra/template.yaml) describes a scheduled Lambda, DynamoDB audit storage and CloudWatch monitoring. The default proof invokes the handler locally with a synthetic batch and disables external writes. A passing local check establishes only local behavior.
 
-The template provisions no HTTP endpoint. The separate `--live` mode requires an operator-provided HTTPS endpoint that accepts the sample event, plus `ANYQUEUE_FUNCTION_URL` in the process environment. See [environment settings](.env.example). Deployment and authorization are outside the local demo. Keep credentials and endpoints private.
+The template provisions no HTTP endpoint. For an authorized test endpoint only, set `ANYQUEUE_TRUSTED_HOST` to its independently approved DNS name and `ANYQUEUE_FUNCTION_URL` to an HTTPS URL on that exact host. Then `python proof/check_deployment.py --live` posts one fictional batch over port 443 with certificate verification. The check rejects credentials, query strings, fragments and redirects. It accepts only an HTTP 200 response of at most 64 KiB with the expected result. See [environment settings](.env.example). Keep endpoint details private.
 
 ## Project information
 

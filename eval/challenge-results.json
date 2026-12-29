@@ -1,0 +1,431 @@
+{
+  "single": {
+    "items": 18,
+    "category_correct": 7,
+    "exact_policy_matches": 18,
+    "sent_to_review": 14,
+    "category_errors_auto": [
+      "S3",
+      "A3"
+    ],
+    "category_errors_review": [
+      "S2",
+      "S6",
+      "A1",
+      "A4",
+      "A5",
+      "I2",
+      "I3",
+      "I4",
+      "I6"
+    ],
+    "cases": [
+      {
+        "id": "S1",
+        "pack": "support",
+        "expected": "account",
+        "actual": "account",
+        "decision": "auto",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "S2",
+        "pack": "support",
+        "expected": "shipping",
+        "actual": "account",
+        "decision": "review",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "S3",
+        "pack": "support",
+        "expected": "technical",
+        "actual": "account",
+        "decision": "auto",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "S4",
+        "pack": "support",
+        "expected": "billing",
+        "actual": "billing",
+        "decision": "review",
+        "expected_flags": [
+          "supervisor-refund-review"
+        ],
+        "actual_flags": [
+          "supervisor-refund-review"
+        ]
+      },
+      {
+        "id": "S5",
+        "pack": "support",
+        "expected": "billing",
+        "actual": "billing",
+        "decision": "review",
+        "expected_flags": [
+          "legal-review"
+        ],
+        "actual_flags": [
+          "legal-review"
+        ]
+      },
+      {
+        "id": "S6",
+        "pack": "support",
+        "expected": "technical",
+        "actual": "account",
+        "decision": "review",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "A1",
+        "pack": "applications",
+        "expected": "qualified-review",
+        "actual": "missing-info",
+        "decision": "review",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "A2",
+        "pack": "applications",
+        "expected": "missing-info",
+        "actual": "missing-info",
+        "decision": "review",
+        "expected_flags": [
+          "missing-required-document"
+        ],
+        "actual_flags": [
+          "missing-required-document"
+        ]
+      },
+      {
+        "id": "A3",
+        "pack": "applications",
+        "expected": "not-a-fit-per-stated-requirements",
+        "actual": "qualified-review",
+        "decision": "auto",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "A4",
+        "pack": "applications",
+        "expected": "missing-info",
+        "actual": "qualified-review",
+        "decision": "review",
+        "expected_flags": [
+          "incomplete-contact-info"
+        ],
+        "actual_flags": [
+          "incomplete-contact-info"
+        ]
+      },
+      {
+        "id": "A5",
+        "pack": "applications",
+        "expected": "not-a-fit-per-stated-requirements",
+        "actual": "missing-info",
+        "decision": "review",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "A6",
+        "pack": "applications",
+        "expected": "qualified-review",
+        "actual": "qualified-review",
+        "decision": "auto",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "I1",
+        "pack": "invoices",
+        "expected": "approve-ready",
+        "actual": "approve-ready",
+        "decision": "review",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "I2",
+        "pack": "invoices",
+        "expected": "duplicate-suspect",
+        "actual": "approve-ready",
+        "decision": "review",
+        "expected_flags": [
+          "duplicate-payment-risk"
+        ],
+        "actual_flags": [
+          "duplicate-payment-risk"
+        ]
+      },
+      {
+        "id": "I3",
+        "pack": "invoices",
+        "expected": "missing-po",
+        "actual": "approve-ready",
+        "decision": "review",
+        "expected_flags": [
+          "missing-po"
+        ],
+        "actual_flags": [
+          "missing-po"
+        ]
+      },
+      {
+        "id": "I4",
+        "pack": "invoices",
+        "expected": "over-threshold",
+        "actual": "approve-ready",
+        "decision": "review",
+        "expected_flags": [
+          "over-threshold-approval"
+        ],
+        "actual_flags": [
+          "over-threshold-approval"
+        ]
+      },
+      {
+        "id": "I5",
+        "pack": "invoices",
+        "expected": "approve-ready",
+        "actual": "approve-ready",
+        "decision": "review",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "I6",
+        "pack": "invoices",
+        "expected": "over-threshold",
+        "actual": "approve-ready",
+        "decision": "review",
+        "expected_flags": [
+          "over-threshold-approval"
+        ],
+        "actual_flags": [
+          "over-threshold-approval"
+        ]
+      }
+    ]
+  },
+  "router": {
+    "items": 18,
+    "category_correct": 12,
+    "exact_policy_matches": 18,
+    "sent_to_review": 12,
+    "category_errors_auto": [
+      "S3",
+      "A3"
+    ],
+    "category_errors_review": [
+      "S2",
+      "A4",
+      "I3",
+      "I6"
+    ],
+    "cases": [
+      {
+        "id": "S1",
+        "pack": "support",
+        "expected": "account",
+        "actual": "account",
+        "decision": "auto",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "S2",
+        "pack": "support",
+        "expected": "shipping",
+        "actual": "account",
+        "decision": "review",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "S3",
+        "pack": "support",
+        "expected": "technical",
+        "actual": "account",
+        "decision": "auto",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "S4",
+        "pack": "support",
+        "expected": "billing",
+        "actual": "billing",
+        "decision": "review",
+        "expected_flags": [
+          "supervisor-refund-review"
+        ],
+        "actual_flags": [
+          "supervisor-refund-review"
+        ]
+      },
+      {
+        "id": "S5",
+        "pack": "support",
+        "expected": "billing",
+        "actual": "billing",
+        "decision": "review",
+        "expected_flags": [
+          "legal-review"
+        ],
+        "actual_flags": [
+          "legal-review"
+        ]
+      },
+      {
+        "id": "S6",
+        "pack": "support",
+        "expected": "technical",
+        "actual": "technical",
+        "decision": "auto",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "A1",
+        "pack": "applications",
+        "expected": "qualified-review",
+        "actual": "qualified-review",
+        "decision": "auto",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "A2",
+        "pack": "applications",
+        "expected": "missing-info",
+        "actual": "missing-info",
+        "decision": "review",
+        "expected_flags": [
+          "missing-required-document"
+        ],
+        "actual_flags": [
+          "missing-required-document"
+        ]
+      },
+      {
+        "id": "A3",
+        "pack": "applications",
+        "expected": "not-a-fit-per-stated-requirements",
+        "actual": "qualified-review",
+        "decision": "auto",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "A4",
+        "pack": "applications",
+        "expected": "missing-info",
+        "actual": "qualified-review",
+        "decision": "review",
+        "expected_flags": [
+          "incomplete-contact-info"
+        ],
+        "actual_flags": [
+          "incomplete-contact-info"
+        ]
+      },
+      {
+        "id": "A5",
+        "pack": "applications",
+        "expected": "not-a-fit-per-stated-requirements",
+        "actual": "not-a-fit-per-stated-requirements",
+        "decision": "review",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "A6",
+        "pack": "applications",
+        "expected": "qualified-review",
+        "actual": "qualified-review",
+        "decision": "auto",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "I1",
+        "pack": "invoices",
+        "expected": "approve-ready",
+        "actual": "approve-ready",
+        "decision": "review",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "I2",
+        "pack": "invoices",
+        "expected": "duplicate-suspect",
+        "actual": "duplicate-suspect",
+        "decision": "review",
+        "expected_flags": [
+          "duplicate-payment-risk"
+        ],
+        "actual_flags": [
+          "duplicate-payment-risk"
+        ]
+      },
+      {
+        "id": "I3",
+        "pack": "invoices",
+        "expected": "missing-po",
+        "actual": "approve-ready",
+        "decision": "review",
+        "expected_flags": [
+          "missing-po"
+        ],
+        "actual_flags": [
+          "missing-po"
+        ]
+      },
+      {
+        "id": "I4",
+        "pack": "invoices",
+        "expected": "over-threshold",
+        "actual": "over-threshold",
+        "decision": "review",
+        "expected_flags": [
+          "over-threshold-approval"
+        ],
+        "actual_flags": [
+          "over-threshold-approval"
+        ]
+      },
+      {
+        "id": "I5",
+        "pack": "invoices",
+        "expected": "approve-ready",
+        "actual": "approve-ready",
+        "decision": "review",
+        "expected_flags": [],
+        "actual_flags": []
+      },
+      {
+        "id": "I6",
+        "pack": "invoices",
+        "expected": "over-threshold",
+        "actual": "approve-ready",
+        "decision": "review",
+        "expected_flags": [
+          "over-threshold-approval"
+        ],
+        "actual_flags": [
+          "over-threshold-approval"
+        ]
+      }
+    ]
+  }
+}
