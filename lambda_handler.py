@@ -5,8 +5,8 @@ same schema as the datasets. With no items, the handler runs a small
 built-in sample batch so an EventBridge scheduled invocation still
 produces audit evidence. Processed audit entries are written to the
 DynamoDB table named by the AUDIT_TABLE environment variable when it
-is set; without it (local invocation) they are returned in the
-response instead. boto3 is imported lazily so local runs and tests
+is set. The response includes processed items and a write count.
+boto3 is imported lazily so local runs and tests
 never require it.
 """
 from __future__ import annotations

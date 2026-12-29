@@ -1,8 +1,56 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
 [project]
 name = "anyqueue-ai"
 version = "0.1.0"
-description = "One engine, any inbox: a domain-agnostic intake engine (classify, prioritise, policy-check, route, draft, review) with pluggable domain packs."
+description = "Offline inbox routing with JSON rules, policy checks, human review and a reproducible evaluation dashboard."
+readme = "README.md"
+license = "LicenseRef-Proprietary"
+license-files = ["LICENSE"]
+authors = [{ name = "phatcobra" }]
 requires-python = ">=3.11"
+keywords = ["automation", "classification", "routing", "human-review", "evaluation", "python"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://phatcobra.github.io/anyqueue-ai/"
+Repository = "https://github.com/phatcobra/anyqueue-ai"
+Issues = "https://github.com/phatcobra/anyqueue-ai/issues"
+Documentation = "https://github.com/phatcobra/anyqueue-ai#readme"
+
+[project.optional-dependencies]
+dev = ["mypy>=1.14,<3", "pytest>=8,<10", "pytest-cov>=6,<8", "ruff>=0.12,<1"]
+
+[tool.hatch.build.targets.wheel]
+only-include = ["anyqueue", "packs", "data"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+addopts = "--strict-config --strict-markers"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.mypy]
+python_version = "3.12"
+check_untyped_defs = true
+warn_unused_ignores = true
+files = ["anyqueue", "lambda_handler.py", "proof/check_deployment.py"]
+
+[[tool.mypy.overrides]]
+module = "boto3"
+ignore_missing_imports = true
+
+[tool.coverage.run]
+branch = true
+source = ["anyqueue"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 80

@@ -179,7 +179,7 @@ def gen_invoices(rng, n):
         "over-threshold": "Invoice {inv} from {vendor} for ${amt}. This five-figure amount exceeds the approval limit and sits above the spending cap.",
     }
     items = []
-    originals = []
+    originals: list[dict] = []
     for i in range(n):
         roll = rng.random()
         if roll < 0.15:

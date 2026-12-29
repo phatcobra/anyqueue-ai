@@ -1,43 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><title>AnyQueue — Dashboard</title>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AnyQueue | Routing report</title>
 <style>
-body { font-family: system-ui, sans-serif; margin: 2rem; color: #1a1a1a; }
-table { border-collapse: collapse; width: 100%; }
-th, td { border: 1px solid #ccc; padding: 0.45rem 0.6rem; text-align: left; }
-th { background: #f0f0f0; }
-.cards { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1rem 0; }
-.card { border: 1px solid #ccc; border-radius: 8px; padding: 1rem; min-width: 180px; }
-.card b { font-size: 1.5rem; display: block; }
-</style></head>
+* {box-sizing:border-box}
+body {background:#f5f7fb; color:#16253d; margin:0; font:16px/1.48 system-ui,sans-serif}
+main,header {max-width:1152px; margin:auto; padding:0 clamp(16px,4vw,48px)}
+header {display:flex; align-items:center; justify-content:space-between; padding-block:24px;
+        border-bottom:1px solid #d6dee9; font-size:1.25rem; letter-spacing:-.04em}
+header strong {display:flex; gap:10px; align-items:center}
+svg {width:32px; height:32px}
+h1,h2,h3,p,dl,dd {margin:0}
+h1 {font-size:clamp(2rem,4vw,3.15rem); line-height:1.15; letter-spacing:-.05em; margin:32px 0 10px}
+h2 {letter-spacing:-.03em; font-size:1.4rem; margin:28px 0 6px}
+h3 {font-size:1.12rem; letter-spacing:-.02em}
+p,dt,small {color:#485e77}
+small,dt {font-size:.875rem}
+.tag {background:#e2ebfd; color:#224795; padding:5px 11px; border-radius:20px;
+      font-size:.8rem; letter-spacing:.01em; font-weight:600}
+.grid {display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:18px 0 24px}
+article,details {border:1px solid #d9e0ea; border-radius:16px; padding:20px; background:white}
+article {font-variant-numeric:tabular-nums}
+article b {display:block; font-size:2rem; line-height:1.3; letter-spacing:-.04em; margin:5px 0}
+.lead {background:#163267; color:white; border-color:#163267}
+.lead small {color:#dce8ff}
+.bar {height:11px; background:#e7edf3; border-radius:12px; overflow:hidden; margin:7px 0 13px}
+.bar span {display:block; height:100%; background:#067763; border-radius:inherit}
+.line {display:flex; justify-content:space-between; gap:6px; margin-top:14px}
+dl {display:grid; grid-template-columns:auto auto; gap:7px 5px;
+    border-top:1px solid #e1e7ef; padding-top:12px}
+dd {text-align:right; font-size:.875rem; font-weight:600}
+summary {cursor:pointer; font-weight:650}
+details p {margin-top:12px}
+footer {padding:22px 0 36px}
+a {color:#184a9f; text-underline-offset:3px}
+@media(max-width:930px){.grid{grid-template-columns:1fr; gap:10px} article {padding:16px}}
+</style>
+</head>
 <body>
-<h1>AnyQueue — one rules engine, any inbox (fixed rules, not AI)</h1>
-<p>Same engine code, three unrelated domain packs. All numbers on this page are
-generated from <code>eval/results.json</code> by the eval harness — none are hand-entered.
-Data is synthetic and generated deterministically by the repo's own generator.</p>
-<div class="cards">
-<div class="card"><b>3000</b>items processed</div>
-<div class="card"><b>100.0%</b>router classification accuracy</div>
-<div class="card"><b>86.5%</b>single-tier accuracy</div>
-<div class="card"><b>30.3%</b>sent to human review</div>
-<div class="card"><b>150.62h</b>estimated time saved</div>
-<div class="card"><b>$0.000760</b>router cost per item</div>
+<header><strong><svg aria-hidden="true" viewBox="0 0 32 32">
+<rect width="32" height="32" fill="#163267" rx="9"/>
+<path d="M8 10h16M8 16h12M8 22h6" stroke="white" stroke-width="3" stroke-linecap="round"/>
+<circle cx="23" cy="22" r="3" fill="#6de1bd"/></svg>AnyQueue</strong>
+<span class="tag">Synthetic data</span></header>
+<main>
+<h1>Which items need a human?</h1>
+<p>The router uses a second set of rules when the first pass is uncertain.
+A policy flag or low final confidence sends an item to review. Both passes use fixed rules.</p>
+<div class="grid">
+<article class="lead"><strong>Sent to review</strong><b>908 / 3,000</b>
+<small>30.3% of all items</small></article>
+<article><strong>Category accuracy</strong><b>100.0%</b>
+<small>86.5% with the first pass alone</small></article>
+<article><strong>Priority accuracy</strong><b>99.2%</b>
+<small>87.0% with the first pass alone</small></article>
 </div>
-<table>
-<tr><th>Domain pack</th><th>Items</th><th>Router accuracy</th><th>Single-tier accuracy</th>
-<th>Priority accuracy</th><th>Policy flags P / R</th><th>Review rate</th><th>Escalation rate</th>
-<th>Cost / item</th><th>Hours saved</th></tr>
-<tr><td>Customer support tickets</td><td>1000</td><td>100.0%</td><td>89.9%</td><td>97.5%</td><td>1.00 / 1.00</td><td>16.1%</td><td>20.0%</td><td>$0.000600</td><td>48.94</td></tr><tr><td>Job applications inbox</td><td>1000</td><td>100.0%</td><td>81.2%</td><td>100.0%</td><td>1.00 / 1.00</td><td>20.9%</td><td>43.3%</td><td>$0.001066</td><td>59.33</td></tr><tr><td>Vendor invoices</td><td>1000</td><td>100.0%</td><td>88.3%</td><td>100.0%</td><td>1.00 / 1.00</td><td>53.8%</td><td>20.7%</td><td>$0.000614</td><td>42.35</td></tr>
-</table>
-<h2>Assumptions (stated, not hidden)</h2>
-<ul>
-<li>Manual baseline, minutes for a human to sort one item by hand, by pack:
-{&quot;support&quot;: 4, &quot;applications&quot;: 5, &quot;invoices&quot;: 6}.</li>
-<li>An auto-processed item still gets 0.5 minutes of human oversight;
-a review-queue item takes the full manual time. Time saved is the difference.</li>
-<li>Cost model: cheap tier $0.0002 per item,
-strong tier $0.002 per item — an illustrative
-small-model vs large-model ratio. The shipped backends are deterministic and local, so the
-real marginal cost of the demo itself is effectively zero.</li>
-</ul>
+<h2>Review rate by queue</h2>
+<p>These examples share vocabulary with the rules. Accuracy includes items sent to review and may fall on unfamiliar text.</p>
+<div class="grid"><article>
+<h3>Customer support tickets</h3>
+<div class="line"><small>161 of 1,000 for review</small><strong>16.1%</strong></div>
+<div aria-hidden="true" class="bar"><span style="width:16.1%"></span></div>
+<dl>
+<dt>First pass accuracy</dt><dd>89.9%</dd>
+<dt>Router accuracy</dt><dd>100.0%</dd>
+<dt>Priority accuracy</dt><dd>97.5%</dd>
+<dt>Flag precision / recall</dt><dd>1.00 / 1.00</dd>
+<dt>Second pass</dt><dd>20.0%</dd>
+<dt>Est. cost per item</dt><dd>$0.000600</dd>
+<dt>Est. hours saved</dt><dd>48.94</dd>
+</dl>
+</article>
+<article>
+<h3>Job applications inbox</h3>
+<div class="line"><small>209 of 1,000 for review</small><strong>20.9%</strong></div>
+<div aria-hidden="true" class="bar"><span style="width:20.9%"></span></div>
+<dl>
+<dt>First pass accuracy</dt><dd>81.2%</dd>
+<dt>Router accuracy</dt><dd>100.0%</dd>
+<dt>Priority accuracy</dt><dd>100.0%</dd>
+<dt>Flag precision / recall</dt><dd>1.00 / 1.00</dd>
+<dt>Second pass</dt><dd>43.3%</dd>
+<dt>Est. cost per item</dt><dd>$0.001066</dd>
+<dt>Est. hours saved</dt><dd>59.33</dd>
+</dl>
+</article>
+<article>
+<h3>Vendor invoices</h3>
+<div class="line"><small>538 of 1,000 for review</small><strong>53.8%</strong></div>
+<div aria-hidden="true" class="bar"><span style="width:53.8%"></span></div>
+<dl>
+<dt>First pass accuracy</dt><dd>88.3%</dd>
+<dt>Router accuracy</dt><dd>100.0%</dd>
+<dt>Priority accuracy</dt><dd>100.0%</dd>
+<dt>Flag precision / recall</dt><dd>1.00 / 1.00</dd>
+<dt>Second pass</dt><dd>20.7%</dd>
+<dt>Est. cost per item</dt><dd>$0.000614</dd>
+<dt>Est. hours saved</dt><dd>42.35</dd>
+</dl>
+</article></div>
+<details><summary>How the time and cost estimates work</summary>
+<p>Manual sorting assumes support 4 min, applications 5 min, invoices 6 min. Each reviewed item still takes the full manual time.
+Other items take 0.5 minutes of oversight.
+The resulting 150.62 hours saved are an estimate.</p>
+<p>Illustrative prices of $0.0002 for the first pass plus $0.0020
+for each second pass yield $0.000760 per item on average.
+The local evaluator makes no paid calls.</p></details>
+<footer><small>Built from <code>eval/results.json</code> ·
+<a href="https://github.com/phatcobra/anyqueue-ai">View code and reproduce results</a></small></footer>
+</main>
 </body></html>

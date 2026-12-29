@@ -159,7 +159,7 @@ class Engine:
         return processed
 
     def process_batch(self, items, pack, mode="router"):
-        seen = set()
+        seen: set[str] = set()
         return [
             self.process_item(item, pack, mode=mode, seen_dedup_keys=seen, seq=i)
             for i, item in enumerate(items)

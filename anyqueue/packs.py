@@ -3,7 +3,7 @@
 A pack is a single JSON file: categories (with keyword sets, owner and
 next-action template), priority signals, field extractors, structured
 field rules, and policy rules. The engine contains zero pack-specific
-code — adding a domain means adding one pack file (see README).
+code. Register new CLI and evaluation packs separately (see README).
 """
 from __future__ import annotations
 

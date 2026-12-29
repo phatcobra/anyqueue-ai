@@ -9,3 +9,14 @@ proof
 __pycache__
 *.pyc
 .pytest_cache
+.env*
+.ruff_cache
+.mypy_cache
+.coverage*
+private
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.*
+htmlcov

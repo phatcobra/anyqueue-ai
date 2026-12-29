@@ -7,10 +7,8 @@ Two deterministic local backends ship in the box and need NO API keys:
 * ``StrongBackend`` — an expanded pass: the full synonym set, plus the
   pack's structured field rules (the "strong tier").
 
-An optional LLM backend interface is defined at the bottom
-(``LLMBackend``) so a real model can be dropped in behind the same
-``classify(item, pack) -> dict`` contract; it is intentionally not
-wired to any provider and raises if used without an injected client.
+The optional LLMBackend stub sketches the ``classify(item, pack) -> dict``
+contract. Provider calls and response parsing are unimplemented.
 
 Cost model (illustrative, stated in the README): every backend call is
 charged a flat per-item cost — cheap $0.0002, strong $0.0020 — roughly
@@ -149,9 +147,8 @@ def _field_rule_matches(fields, rule):
 class LLMBackend:
     """Optional LLM backend interface (not configured by default).
 
-    Inject any callable ``client(prompt: str) -> str`` that returns the
-    category name. This exists to document the integration point; the
-    shipped engine runs fully offline on the deterministic backends.
+    A client alone is insufficient. Implement classification and response
+    validation before using this interface.
     """
 
     name = "llm"

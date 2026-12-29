@@ -1,6 +1,6 @@
 """Eval harness.
 
-Runs the engine over every pack's gold dataset twice — model-router
+Runs the engine over every pack's labeled synthetic dataset twice — rules router
 mode and single-tier (cheap only) mode — and reports, per pack and
 overall: classification accuracy, priority accuracy, policy-flag
 precision/recall, human-review rate, escalation rate, cost per item,
@@ -9,8 +9,7 @@ baseline (minutes per item for a human to sort by hand) and assumes
 an auto-processed item still gets 0.5 minutes of human oversight,
 while a review-queue item takes the full manual time.
 
-Every number in the README and dashboard comes from the JSON this
-script writes to eval/results.json. Nothing is hand-entered.
+The dashboard reads eval/results.json. The README summarizes a snapshot.
 """
 from __future__ import annotations
 
