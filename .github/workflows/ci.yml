@@ -41,8 +41,9 @@ jobs:
         run: |
           python -m anyqueue.generate
           python -m anyqueue.evaluate
+          python -m anyqueue.challenge
           python -m anyqueue.dashboard
-          git diff --exit-code -- dashboard/index.html
+          git diff --exit-code -- data dashboard/index.html eval/challenge-results.json
       - name: Exercise the local handler
         run: python proof/check_deployment.py
       - name: Stage the reviewed dashboard only
