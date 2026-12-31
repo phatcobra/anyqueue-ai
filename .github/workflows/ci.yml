@@ -46,9 +46,9 @@ jobs:
           git diff --exit-code -- data dashboard/index.html eval/challenge-results.json
       - name: Exercise the local handler
         run: python proof/check_deployment.py
-      - name: Stage the reviewed dashboard only
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+      - name: Check and stage only the committed dashboard
         run: |
+          test "$(git ls-tree HEAD -- dashboard/index.html | cut -d ' ' -f1)" = 100644
           mkdir .site
           git show HEAD:dashboard/index.html > .site/index.html
           test -s .site/index.html
