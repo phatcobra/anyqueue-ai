@@ -44,7 +44,15 @@ def test_generated_inputs_and_report_reproduce(tmp_path, monkeypatch):
     evaluate.main()
     path = dashboard.build_dashboard()
     assert path == tmp_path / "dashboard" / "index.html"
-    assert path.read_text(encoding="utf-8") == (ROOT / "dashboard" / "index.html").read_text(encoding="utf-8")
+    page = path.read_text(encoding="utf-8")
+    assert page == (ROOT / "dashboard" / "index.html").read_text(encoding="utf-8")
+    policy = (
+        '<meta http-equiv="Content-Security-Policy" content="'
+        "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+        '">'
+    )
+    assert page.split('<meta charset="utf-8">', 1)[1].lstrip().startswith(policy)
+    assert "<script" not in page.lower()
 
 
 def test_dashboard_escapes_labels_and_uses_summary_counts(tmp_path):

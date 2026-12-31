@@ -85,6 +85,7 @@ def build_dashboard(results_path=None, out_path=None):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AnyQueue | Routing report</title>
 <style>{STYLE}</style>
